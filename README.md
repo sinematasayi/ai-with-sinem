@@ -2,7 +2,7 @@
 
 AI paralysis is real. So where should someone outside tech start?
 
-This is my collection of short, practical guides for people who don't work in tech: curious about AI, but not sure where to begin. Each guide starts with why it matters to you, then shows you how, with examples you can copy. I'm learning as I go too, so I share what actually works for me.
+This is my collection of short, practical guides and skills for people who don't work in tech: curious about AI, but not sure where to begin. Each one starts with why it matters to you, then shows you how, with examples you can copy. I'm learning as I go too, so I share what actually works for me.
 
 ## Guides
 Two topics:
