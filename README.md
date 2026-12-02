@@ -17,7 +17,8 @@ Two topics:
 
 | # | Guide | What you'll learn | Topic | Status |
 |---|---|---|---|---|
-| 01 | 10 best practices to use Claude smarter, not harder | Simple habits for better answers in less time, without hitting your limits | Work smarter | coming soon |
+| 01 | [10 best practices to use Claude smarter, not harder](guides/work-smarter/01-use-claude-smarter.md) | Simple habits for better answers in less time, without hitting your limits | Work smarter | live |
+| 02 | [Claude Code best practices](guides/work-smarter/02-claude-code-best-practices.md) | Habits and commands to work faster in Claude Code and use less of your plan | Work smarter | live |
 
 ## Repo map
 - `guides/set-up/`: guides for getting started
