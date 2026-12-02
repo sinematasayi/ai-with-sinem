@@ -1,4 +1,4 @@
-# Claude Code best practices
+# 5 best practices to use Claude Code smarter, not harder
 
 *Simple habits and commands to work faster in Claude Code and use less of your plan.*
 
