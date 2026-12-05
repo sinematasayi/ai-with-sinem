@@ -4,13 +4,15 @@ Claude skills for everyday work outside GTM. One folder per skill, each with its
 
 ## My content system
 
-Four skills I use to go from an idea to a published piece. They're my way of working, shared so you can copy it, not the one right way to write. Take what helps and change the rest.
+**The goal:** an AI content team that gets me from a messy idea to a publish-ready piece (a caption, post, guide or case study) faster, in my own voice, with one brand file as the source of truth.
+
+Four skills do the work. They're my way of working, shared so you can copy it, not the one right way to write. Take what helps and change the rest.
 
 **Which skill when**
 
-| You have | Use | Who writes |
+| When to use it | Skill | Who does what |
 |---|---|---|
-| A messy idea, and you're not sure where it fits or if it's worth posting | [sort-raw-ideas](sort-raw-ideas/) | You decide, Claude sorts and drafts from your words |
+| A messy idea, and you want to see where it fits in your brand | [sort-raw-ideas](sort-raw-ideas/) | You decide, Claude sorts and drafts from your words |
 | Your own draft of anything: post, caption, newsletter, blog, or a guide or case study in your own format | [edit-draft-copy](edit-draft-copy/) | You write, Claude edits the text and style |
 | An approved piece you want on another platform | [edit-draft-copy](edit-draft-copy/), adapt mode | Claude reshapes, you approve |
 | A how-to guide you want in my guide format | [write-how-to-guide](write-how-to-guide/) | Claude writes, you supply the facts |
@@ -21,3 +23,5 @@ Four skills I use to go from an idea to a published piece. They're my way of wor
 **No fixed order.** Each skill works on its own. Start with whichever matches what you have. Two common paths:
 - Messy idea → sort-raw-ideas → edit-draft-copy → post.
 - Finished build → write-case-study → edit-draft-copy in adapt mode → LinkedIn post.
+
+**What's next.** This is version one. Next on the list: editing beyond copy (visuals and video), distribution (scheduling posts from a content strategy), and bundling the skills into one plugin. The full story is in the [AI content team case study](https://github.com/sinematasayi/gtm-library/tree/main/use-cases/06-ai-content-team). Ideas welcome: hello@sinematasayi.com.
