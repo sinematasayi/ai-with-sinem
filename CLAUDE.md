@@ -3,7 +3,7 @@
 My public repo of AI guides and skills for people outside tech who want to upskill in AI. This has evolved rather naturally as a side quest as I was on the mission to automate my GTM job, and make myself redundant. Everything that isn't GTM lives here; GTM and GEO use cases stay in gtm-library.
 
 ## Who this repo is for
-- Curious and high-agency people who want to learn AI but don't know where to start: curious, not technical, a bit overwhelmed.
+- High-agency people who want to learn AI but don't know where to start: curious, not technical, a bit overwhelmed.
 - Each piece should leave them able to do one thing they couldn't before, without code.
 
 ## How it's organised
