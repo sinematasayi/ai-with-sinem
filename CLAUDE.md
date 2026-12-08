@@ -1,19 +1,33 @@
 # ai-with-sinem
 
-My public repo of AI guides and skills for people outside tech. Website chapter 02, "Side Project". Everything that isn't GTM lives here; GTM and GEO stay in gtm-library.
+My public repo of AI guides and skills for people outside tech who want to upskill in AI. Website chapter 02, "Side Project". One part of my brand, not the core. Everything that isn't GTM lives here; GTM and GEO use cases stay in gtm-library.
+
+## Who this repo is for
+- People on social media who want to learn AI but don't know where to start: curious, not technical, a bit overwhelmed.
+- Each piece should leave them able to do one thing they couldn't before, without code.
+
+## How it's organised
+- Every guide or skill answers one use case: a moment when a reader would reach for it ("I want to set up Claude", "What is a CLAUDE.md?", "I want a first training plan from a questionnaire").
+- Two maturity levels: Set up (tools, connectors, GitHub basics) → Work smarter (prompts, shortcuts, saving usage, everyday use cases). Add a level only when a piece fits neither.
 
 ## Safety rules — this repo is public
 1. Never write API keys, tokens or passwords into any file.
 2. No phone number anywhere: not in files, not in code, not in commit messages.
 3. No postal address anywhere.
-4. Before every commit, check the staged files against these rules. If anything breaks them, stop and tell me.
+4. No client or prospect names.
+5. Before every commit, check the staged files against these rules. If anything breaks them, stop and tell me.
 
 ## How guides are written
 - Reader: someone outside tech, curious but overwhelmed. Why it matters to them first, then how.
 - Follow `templates/guide-template.md`: the one idea → numbered tips (Why it matters / How to do it / Mini prompt) → 30-second checklist.
 - Voice: plain English, first person, short sentences, no hype.
-- Topics: **Set up** goes in `guides/set-up/`, **Work smarter** in `guides/work-smarter/`.
+- Levels: **Set up** goes in `guides/set-up/`, **Work smarter** in `guides/work-smarter/`.
 - Files: two-digit number + kebab-case, e.g. `01-use-claude-smarter.md`.
+
+## How skills are added
+- Every public skill is a one-off copy of a private claude-coach skill, made with release-skill. It doesn't stay in sync; a major change means a new release and version number.
+- Names: kebab-case, verb first, in words a beginner gets (e.g. `write-how-to-guide`).
+- Every skill folder has a README a non-technical person can follow.
 
 ## Keep the README current
 When a guide is added or its status changes, update the guides table in README.md in the same commit. New skills need no README change.
