@@ -1,12 +1,12 @@
 ---
-title: "4 steps that install any GitHub skill safely"
+title: "Install a Claude skill from GitHub safely, in 4 steps"
 level: Set up
 for: Claude beginners who found a skill on GitHub and want to use it
 date: 2026-12-09
 verified: 2026-12-09
 ---
 
-# 4 steps that install any GitHub skill safely
+# Install a Claude skill from GitHub safely, in 4 steps
 
 **I give:** 4 steps to get a skill from GitHub into Claude, with or without the terminal
 **You get:** a skill that works for you, and the peace of mind that you read it before it ran
@@ -145,5 +145,5 @@ This didn't work. I expected [WHAT YOU EXPECTED, e.g. "the skill to show up in m
 ```
 
 ## Next
-- [8 prompts from empty folder to live website](build-your-own-website-with-claude-code.md)
+- [Build your website with Claude Code: 8 prompts from empty folder to live site](build-your-own-website-with-claude-code.md)
 - Want a guide on something? Write to me at hello@sinematasayi.com

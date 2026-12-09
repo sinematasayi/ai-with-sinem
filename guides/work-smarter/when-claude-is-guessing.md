@@ -78,5 +78,5 @@ This didn't work. I expected [WHAT YOU EXPECTED, e.g. "an honest 'I don't know'"
 ```
 
 ## Next
-- [10 best practices to use Claude smarter, not harder](use-claude-smarter.md)
+- [10 habits for better Claude answers without hitting your limits](use-claude-smarter.md)
 - Want a guide on something? Write to me at hello@sinematasayi.com

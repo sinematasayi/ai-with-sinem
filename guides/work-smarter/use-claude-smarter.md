@@ -1,4 +1,4 @@
-# 10 best practices to use Claude smarter, not harder
+# 10 habits for better Claude answers without hitting your limits
 
 *A beginner's guide to getting more out of Claude while doing less*
 
@@ -161,4 +161,4 @@ What in this chat is making it heavy: long files, many topics, or tools? Give me
 - [ ] Repeat tasks have a saved recipe
 - [ ] I checked my usage once in a while
 
-*Using Claude Code? See [5 best practices to use Claude Code smarter, not harder](claude-code-best-practices.md) for the extras.*
+*Using Claude Code? See [5 Claude Code habits that save time and plan usage](claude-code-best-practices.md) for the extras.*

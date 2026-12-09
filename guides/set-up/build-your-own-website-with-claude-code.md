@@ -1,12 +1,12 @@
 ---
-title: "8 prompts from empty folder to live website"
+title: "Build your website with Claude Code: 8 prompts from empty folder to live site"
 level: Set up
 for: Non-technical people who want their own website, without a website builder
 date: 2026-12-09
 verified: 2026-12-09
 ---
 
-# 8 prompts from empty folder to live website
+# Build your website with Claude Code: 8 prompts from empty folder to live site
 
 **I give:** 8 prompts that take Claude Code from an empty folder to a live website.
 **You get:** a fast, mobile-friendly site on your own domain that you own, understand and can change yourself.
@@ -149,5 +149,5 @@ This didn't work. I expected [WHAT YOU EXPECTED, e.g. "a table"]. I got [WHAT YO
 
 ## Next
 
-- Next set-up guide: [4 steps that install any GitHub skill safely](install-a-skill-from-github.md)
+- Next set-up guide: [Install a Claude skill from GitHub safely, in 4 steps](install-a-skill-from-github.md)
 - Built yours, or got stuck? Send me your link or your feedback: hello@sinematasayi.com
