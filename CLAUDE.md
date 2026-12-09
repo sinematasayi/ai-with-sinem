@@ -7,6 +7,7 @@ My public repo of AI guides and skills for people outside tech who want to upski
 - Each piece should leave them able to do one thing they couldn't before, without code.
 
 ## How it's organised
+- Only reader-facing pieces live here: guides and skills. Posts, case studies and other working files stay in the private claude-coach repo (`content/`).
 - Every guide or skill answers one use case: a moment when a reader would reach for it ("I want to set up Claude", "What is a CLAUDE.md?", "Why is Claude giving me wrong answers").
 - Two maturity levels: Set up (tools, connectors, GitHub basics) → Work smarter (prompts, shortcuts, saving usage, everyday use cases). More coming over time. 
 
@@ -19,7 +20,7 @@ My public repo of AI guides and skills for people outside tech who want to upski
 
 ## How guides are written
 - Reader: someone outside tech, curious but overwhelmed. Why it matters to them first, then how.
-- Follow `templates/guide-template.md`: the one idea → numbered tips (Why it matters / How to do it / Mini prompt) → 30-second checklist.
+- Follow `templates/guide-template.md`: I give / You get → hook → why this works → 3–10 numbered units (prompts or steps) → how to use it → if it goes wrong → next. Guides 01 and 02 use an older format; refit them when they're next updated.
 - Voice: plain English, first person, short sentences, no hype.
 - Levels: **Set up** goes in `guides/set-up/`, **Work smarter** in `guides/work-smarter/`.
 - Files: two-digit number + kebab-case, e.g. `01-use-claude-smarter.md`.

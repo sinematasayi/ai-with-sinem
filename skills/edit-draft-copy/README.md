@@ -7,7 +7,7 @@ Turns your own draft into ready-to-post copy, whatever the format: post, caption
 ## Install
 
 - **Claude (claude.ai or the desktop app):** download this folder, zip it, then upload the zip under Skills in Claude's settings.
-- **Claude Code:** copy this folder into `~/.claude/skills/`. Step by step: [How to install a Claude Code skill from GitHub](https://github.com/sinematasayi/gtm-library/blob/main/use-cases/00-foundation/how-to-install-a-skill-from-github.md).
+- **Claude Code:** copy this folder into `~/.claude/skills/`. Step by step: [4 steps that install any GitHub skill safely](../../guides/set-up/03-install-a-skill-from-github.md).
 
 **Optional:** if you have a brand file (who you write for, topics, tone, off-limits), add a line like `Brand file: brand.md` to your project instructions. No brand file? The skill asks a few questions the first time.
 
