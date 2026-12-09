@@ -17,13 +17,13 @@ New to all this? Start with some of the 'Set Up' guides. Already using Claude da
 3. Copy the mini prompts into Claude (or any AI chat) and try them on your own work.
 4. Finish with the 30-second checklist so it sticks.
 
-| # | Guide | What you'll learn | Level | Status |
-|---|---|---|---|---|
-| 01 | [10 best practices to use Claude smarter, not harder](guides/work-smarter/01-use-claude-smarter.md) | Simple habits for better answers in less time, without hitting your limits | Work smarter | live |
-| 02 | [5 best practices to use Claude Code smarter, not harder](guides/work-smarter/02-claude-code-best-practices.md) | Habits and commands to work faster in Claude Code and use less of your plan | Work smarter | live |
-| 03 | [4 steps that install any GitHub skill safely](guides/set-up/03-install-a-skill-from-github.md) | How to check a skill before it runs, then install it with a zip file or with Claude Code | Set up | live |
-| 04 | [8 prompts from empty folder to live website](guides/set-up/04-build-your-own-website-with-claude-code.md) | Build your own website with Claude Code, no website builder | Set up | live |
-| 05 | [3 prompts that show you when Claude is guessing](guides/work-smarter/05-when-claude-is-guessing.md) | When not to trust Claude, and what to ask instead | Work smarter | live |
+| Guide | What you'll learn | Level | Status |
+|---|---|---|---|
+| [4 steps that install any GitHub skill safely](guides/set-up/install-a-skill-from-github.md) | How to check a skill before it runs, then install it with a zip file or with Claude Code | Set up | live |
+| [8 prompts from empty folder to live website](guides/set-up/build-your-own-website-with-claude-code.md) | Build your own website with Claude Code, no website builder | Set up | live |
+| [10 best practices to use Claude smarter, not harder](guides/work-smarter/use-claude-smarter.md) | Simple habits for better answers in less time, without hitting your limits | Work smarter | live |
+| [5 best practices to use Claude Code smarter, not harder](guides/work-smarter/claude-code-best-practices.md) | Habits and commands to work faster in Claude Code and use less of your plan | Work smarter | live |
+| [3 prompts that show you when Claude is guessing](guides/work-smarter/when-claude-is-guessing.md) | When not to trust Claude, and what to ask instead | Work smarter | live |
 
 ## Skills
 A skill is a set of instructions you add to Claude so it does one job your way, every time. Mine are in `skills/`. Each one has a README that shows you how to install it.

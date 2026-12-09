@@ -145,5 +145,5 @@ This didn't work. I expected [WHAT YOU EXPECTED, e.g. "the skill to show up in m
 ```
 
 ## Next
-- [8 prompts from empty folder to live website](04-build-your-own-website-with-claude-code.md)
+- [8 prompts from empty folder to live website](build-your-own-website-with-claude-code.md)
 - Want a guide on something? Write to me at hello@sinematasayi.com

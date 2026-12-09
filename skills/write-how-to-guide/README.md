@@ -9,7 +9,7 @@ You answer three short questions; Claude writes, checks the facts and shows you 
 ## Install
 
 - **Claude (claude.ai or the desktop app):** download this folder, zip it, then upload the zip under Skills in Claude's settings.
-- **Claude Code:** copy this folder into `~/.claude/skills/`. Step by step: [4 steps that install any GitHub skill safely](../../guides/set-up/03-install-a-skill-from-github.md).
+- **Claude Code:** copy this folder into `~/.claude/skills/`. Step by step: [4 steps that install any GitHub skill safely](../../guides/set-up/install-a-skill-from-github.md).
 
 **Optional:** if you have a brand file (who you write for, topics, tone, off-limits), add a line like `Brand file: brand.md` to your project instructions. No brand file? The skill asks a few questions the first time.
 

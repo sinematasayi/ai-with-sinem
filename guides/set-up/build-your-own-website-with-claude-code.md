@@ -149,5 +149,5 @@ This didn't work. I expected [WHAT YOU EXPECTED, e.g. "a table"]. I got [WHAT YO
 
 ## Next
 
-- Next set-up guide: [4 steps that install any GitHub skill safely](03-install-a-skill-from-github.md)
+- Next set-up guide: [4 steps that install any GitHub skill safely](install-a-skill-from-github.md)
 - Built yours, or got stuck? Send me your link or your feedback: hello@sinematasayi.com
