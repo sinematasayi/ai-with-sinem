@@ -4,18 +4,23 @@ AI paralysis is real. So where do you start if you don't work in tech? Most peop
 
 I am not an AI engineer or hardcore coder either. I work in go-to-market across Marketing & Sales, and I'm learning AI by building things for my own work. And I'm here to share my easy-to-follow tips and tricks because I believe everyone can find value in working with AI rather than being paralyzed by it.
 
-## Where to start
-Two levels:
-- **Set up:** your first steps. Basics, tools, connectors, GitHub basics.
-- **Work smarter:** for when you use AI every day and want better answers with less effort.
+## What's in here
 
-New to all this? Start with some of the 'Set Up' guides. Already using Claude daily? Go straight to 'Work Smarter' guides.
+Everything is sorted by where you are with AI:
+
+- [Set up](guides/set-up/) is for your first steps: the basics, the tools, connecting Claude to your apps, and enough GitHub to follow along. New to all this? Start here.
+- [Work smarter](guides/work-smarter/) is for when you already use AI every day and want better answers with less effort.
+- [Skills](skills/) are instructions you add to Claude so it does one job your way, every time. Each one has a README that shows you how to install it.
+- [Templates](templates/) hold the format every guide follows, if you want to write your own.
+
+Working in go-to-market? The next levels, GTM and GEO, live in my [GTM Library](https://github.com/sinematasayi/gtm-library).
 
 ## How to use a guide
+
 1. Pick one from the table and open it. GitHub shows it like a normal page, no setup needed.
-2. Read the tips in order, or jump to the one you need.
-3. Copy the mini prompts into Claude (or any AI chat) and try them on your own work.
-4. Finish with the 30-second checklist so it sticks.
+2. Work through it in order, or jump to the part you need.
+3. Copy the prompts into Claude (or any AI chat) and try them on your own work. Replace everything in [CAPITALS] first.
+4. Finish with the checklist or the "If it goes wrong" section at the end, so it sticks.
 
 | Guide | What you'll learn | Level | Status |
 |---|---|---|---|
@@ -24,15 +29,6 @@ New to all this? Start with some of the 'Set Up' guides. Already using Claude da
 | [10 habits for better Claude answers without hitting your limits](guides/work-smarter/use-claude-smarter.md) | Simple habits for better answers in less time, without hitting your limits | Work smarter | live |
 | [5 Claude Code habits that save time and plan usage](guides/work-smarter/claude-code-best-practices.md) | Habits and commands to work faster in Claude Code and use less of your plan | Work smarter | live |
 | [3 prompts that show you when Claude is guessing](guides/work-smarter/when-claude-is-guessing.md) | When not to trust Claude, and what to ask instead | Work smarter | live |
-
-## Skills
-A skill is a set of instructions you add to Claude so it does one job your way, every time. Mine are in `skills/`. Each one has a README that shows you how to install it.
-
-## What's in here
-- `guides/set-up/`: first steps
-- `guides/work-smarter/`: everyday use
-- `skills/`: skills you can install
-- `templates/`: the template every guide follows
 
 ---
 
