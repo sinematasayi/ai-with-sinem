@@ -6,11 +6,18 @@ I am not an AI engineer or hardcore coder either. I work in go-to-market across 
 
 ## What's in here
 
-Everything is sorted by where you are with AI:
+To help you learn and use AI as part of daily life and work, I share what I built for you: Guides that walk you through a specific process, as well as skills you can install and reuse.
+
+### Guides: learn it step by step
+
+A guide walks you through one use case, with mini prompts to copy and a short explanation of why each step matters. For example, [how to install a Claude skill from GitHub safely](guides/set-up/install-a-claude-skill-from-github-safely-in-4-steps.md). Guides are sorted by where you are with AI:
 
 - [Set up](guides/set-up/) is for your first steps: the basics, the tools, connecting Claude to your apps, and enough GitHub to follow along. New to all this? Start here.
 - [Work smarter](guides/work-smarter/) is for when you already use AI every day and want better answers with less effort.
-- [Skills](skills/) are instructions you add to Claude so it does one job your way, every time. Each one has a README that shows you how to install it.
+
+### Skills: install once, use again and again
+
+A [skill](skills/) is a set of instructions you add to Claude so it does one real task your way, every time, like editing a draft or writing a case study. You install it once and run it whenever you need it. Each skill has a README that shows you how to install it.
 
 Working in go-to-market? The next levels, GTM and GEO, live in my [GTM Library](https://github.com/sinematasayi/gtm-library).
 
