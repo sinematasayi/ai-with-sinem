@@ -165,4 +165,4 @@ What in this chat is making it heavy: long files, many topics, or tools? Give me
 - [ ] Repeat tasks have a saved recipe
 - [ ] I checked my usage once in a while
 
-*Using Claude Code? See [5 Claude Code habits that save time and plan usage](claude-code-best-practices.md) for the extras.*
+*Using Claude Code? See [5 Claude Code habits that save time and plan usage](5-claude-code-habits-that-save-time-and-plan-usage.md) for the extras.*
