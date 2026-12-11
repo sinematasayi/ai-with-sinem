@@ -23,7 +23,7 @@ My public repo of AI guides and skills for people outside tech who want to upski
 - Guide format: I give / You get → hook → why this works → 3–10 numbered units (prompts or steps) → how to use it → if it goes wrong → next. The two best-practice guides (10 habits…, 5 Claude Code habits…) use an older format; refit them when they're next updated.
 - Voice: plain English, first person, short sentences, no hype.
 - Levels: **Set up** goes in `guides/set-up/`, **Work smarter** in `guides/work-smarter/`.
-- Files: the guide's title in kebab-case, e.g. `3-prompts-that-show-you-when-claude-is-guessing.md`. If the title changes, rename the file and fix every link to it.
+- Files: the guide's title in kebab-case, e.g. `3-prompts-that-show-you-when-claude-is-guessing.md`. For a long title with a colon, use only the part before it, e.g. `website-part-1-build-your-website-with-claude-code.md`. If the title changes, rename the file and fix every link to it.
 
 ## How skills are added
 - Every public skill is a one-off copy of a private claude-coach skill, made with release-skill. It doesn't stay in sync; a major change means a new release and version number.

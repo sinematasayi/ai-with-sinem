@@ -146,5 +146,5 @@ This didn't work. I expected [WHAT YOU EXPECTED, e.g. "the skill to show up in m
 ```
 
 ## Next
-- [Website, part 1 · Build your website with Claude Code: 8 prompts from empty folder to live site](website-part-1-build-your-website-with-claude-code-8-prompts-from-empty-folder-to-live-site.md)
+- [Website, part 1 · Build your website with Claude Code: 8 prompts from empty folder to live site](website-part-1-build-your-website-with-claude-code.md)
 - Want a guide on something? Write to me at hello@sinematasayi.com

@@ -24,8 +24,8 @@ Working in go-to-market? The next levels, GTM and GEO, live in my [GTM Library](
 | Guide | What you'll learn | Level | Status |
 |---|---|---|---|
 | [Install a Claude skill from GitHub safely, in 4 steps](guides/set-up/install-a-claude-skill-from-github-safely-in-4-steps.md) | How to check a skill before it runs, then install it with a zip file or with Claude Code | Set up | live |
-| [Website, part 1 · Build your website with Claude Code: 8 prompts from empty folder to live site](guides/set-up/website-part-1-build-your-website-with-claude-code-8-prompts-from-empty-folder-to-live-site.md) | Build your own website with Claude Code, no website builder | Set up | live |
-| [Website, part 2 · Customize your website with these 7 prompts: from font to animation](guides/set-up/website-part-2-customize-your-website-with-these-7-prompts-from-font-to-animation.md) | Give your site a look that's yours, with the right design tool at each stage | Set up | live |
+| [Website, part 1 · Build your website with Claude Code: 8 prompts from empty folder to live site](guides/set-up/website-part-1-build-your-website-with-claude-code.md) | Build your own website with Claude Code, no website builder | Set up | live |
+| [Website, part 2 · Customize your website with these 7 prompts: from font to animation](guides/set-up/website-part-2-customize-your-website.md) | Give your site a look that's yours, with the right design tool at each stage | Set up | live |
 | [10 habits for better Claude answers without hitting your limits](guides/work-smarter/10-habits-for-better-claude-answers-without-hitting-your-limits.md) | Simple habits for better answers in less time, without hitting your limits | Work smarter | live |
 | [5 Claude Code habits that save time and plan usage](guides/work-smarter/5-claude-code-habits-that-save-time-and-plan-usage.md) | Habits and commands to work faster in Claude Code and use less of your plan | Work smarter | live |
 | [3 prompts that show you when Claude is guessing](guides/work-smarter/3-prompts-that-show-you-when-claude-is-guessing.md) | When not to trust Claude, and what to ask instead | Work smarter | live |

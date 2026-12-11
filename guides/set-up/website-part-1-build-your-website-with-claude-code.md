@@ -151,6 +151,6 @@ This didn't work. I expected [WHAT YOU EXPECTED, e.g. "a table"]. I got [WHAT YO
 
 ## Next
 
-- Make it look like yours: [Website, part 2 · Customize your website with these 7 prompts: from font to animation](website-part-2-customize-your-website-with-these-7-prompts-from-font-to-animation.md)
+- Make it look like yours: [Website, part 2 · Customize your website with these 7 prompts: from font to animation](website-part-2-customize-your-website.md)
 - Next set-up guide: [Install a Claude skill from GitHub safely, in 4 steps](install-a-claude-skill-from-github-safely-in-4-steps.md)
 - Built yours, or got stuck? Send me your link or your feedback: hello@sinematasayi.com
