@@ -1,12 +1,12 @@
 ---
-title: "Website, part 2 · 7 prompts to make your website look like yours: from font to animation"
+title: "Website, part 2 · Customize your website with these 7 prompts: from font to animation"
 level: Set up
 for: Non-technical people who built a site with Claude Code and want it to look like theirs
 date: 2026-12-11
 verified: 2026-12-11
 ---
 
-# Website, part 2 · 7 prompts to make your website look like yours: from font to animation
+# Website, part 2 · Customize your website with these 7 prompts: from font to animation
 
 **I give:** 7 prompts, one per design stage, each with the tools that help at that stage.
 **You get:** a website that looks like yours, built up one stage at a time, with only the tools you need right now.
@@ -34,13 +34,13 @@ Save the agreed direction as direction.md. Don't change any code yet.
 
 ### 02 · Pick and pair your fonts: one for headings, one for text
 
-Fonts change the look more than any other choice, and good ones are free. Start with one family, and [add a second](https://fonts.google.com/knowledge/choosing_type/pairing_typefaces) only if it looks clearly different without fighting the first. [Google Fonts](https://developers.google.com/fonts/faq) and [Fontshare](https://www.fontshare.com/licenses/itf-ffl) allow commercial use and hosting on your own site. In the EU, self-host: a [Munich court ruled in 2022](https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2022-N-612?hl=true) that loading Google Fonts from Google without consent broke GDPR. [Bunny Fonts](https://fonts.bunny.net/about) is a privacy-friendly alternative.
+Fonts change the look more than any other choice, and good ones are free. Start with one family, and [add a second](https://fonts.google.com/knowledge/choosing_type/pairing_typefaces) only if it looks clearly different without fighting the first. [Google Fonts](https://fonts.google.com) and [Fontshare](https://www.fontshare.com) both let you download fonts and host them on your own site.
 
 ```
 Read direction.md. Suggest three font options from Google Fonts or Fontshare: either one family for headings and text, or one font for headings and one for body text.
 For each option: the names, why it fits my direction, and its license, including whether I can use it commercially and host it on my own site.
 Build a test page that shows my real headline and one paragraph in each option, so I can compare them in the browser.
-When I pick one, host the font files in this repo, keep only the weights I use, and update the fonts in my design tokens. If it's a Fontshare font, don't trim or change the files: its license doesn't allow it.
+When I pick one, download the font files into this repo, keep only the weights I use, and update the fonts in my design tokens. Check first that the license allows this.
 ```
 
 ### 03 · Write your style file (DESIGN.md): start from a real site's, then make it yours
