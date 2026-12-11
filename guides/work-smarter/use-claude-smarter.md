@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # 10 habits for better Claude answers without hitting your limits
 
 *A beginner's guide to getting more out of Claude while doing less*

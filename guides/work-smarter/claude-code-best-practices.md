@@ -1,3 +1,7 @@
+---
+status: approved
+---
+
 # 5 Claude Code habits that save time and plan usage
 
 *Simple habits and commands to work faster in Claude Code and use less of your plan.*

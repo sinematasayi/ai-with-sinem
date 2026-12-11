@@ -4,6 +4,7 @@ level: Work smarter
 for: People who use Claude for work and act on what it tells them
 date: 2026-12-09
 verified: 2026-12-09
+status: approved
 ---
 
 # 3 prompts that show you when Claude is guessing

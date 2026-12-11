@@ -4,6 +4,7 @@ level: Set up
 for: Claude beginners who found a skill on GitHub and want to use it
 date: 2026-12-09
 verified: 2026-12-09
+status: approved
 ---
 
 # Install a Claude skill from GitHub safely, in 4 steps

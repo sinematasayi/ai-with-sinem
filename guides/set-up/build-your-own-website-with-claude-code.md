@@ -5,6 +5,7 @@ for: Non-technical people who want their own website, without a website builder
 date: 2026-12-09
 verified: 2026-12-09
 updated: 2026-12-11
+status: approved
 ---
 
 # Website, part 1 · Build your website with Claude Code: 8 prompts from empty folder to live site
