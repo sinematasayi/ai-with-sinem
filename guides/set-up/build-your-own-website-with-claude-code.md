@@ -4,6 +4,7 @@ level: Set up
 for: Non-technical people who want their own website, without a website builder
 date: 2026-12-09
 verified: 2026-12-09
+updated: 2026-12-11
 ---
 
 # Build your website with Claude Code: 8 prompts from empty folder to live site
@@ -17,7 +18,7 @@ Most AI-built websites look the same: default fonts, a purple gradient, filler t
 
 Claude builds what you describe. Describe it vaguely and you get the average of every website it has seen. So these prompts make Claude plan before it builds, start from your brand, and check its own work before you see it.
 
-The site is plain HTML and CSS. Imagine HTML as the skeleton of a web page: what's on it and in what order. CSS is the clothes: colours, fonts, layout. You won't write either yourself. No framework means nothing to update, nothing to break, and [free hosting on GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages).
+The site is plain HTML and CSS. Imagine HTML as the skeleton of a web page: what's on it and in what order. CSS is the clothes: colors, fonts, layout. You won't write either yourself. No framework means nothing to update, nothing to break, and [free hosting on GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages).
 
 ## The 8 prompts
 
@@ -43,7 +44,7 @@ My brand file [FILE NAME, e.g. "brand.md"] is in this folder and private. Add it
 Most first sites fail before the first line of code: nobody decided who the site is for or what a visitor should do. Switch to plan mode first, so Claude asks and plans but changes nothing. No brand file yet? Make one with Brand Guide 101 [link, added once it's public].
 
 ```
-Read my brand file [FILE NAME] for who I am, my voice, my colours and my fonts.
+Read my brand file [FILE NAME] for who I am, my voice, my colors and my fonts.
 I want a personal website, [ONE PAGE OR SEVERAL PAGES]. It's for [WHO, e.g. "founders who need a GTM lead"], and the one thing they should do is [ACTION, e.g. "book a call"].
 Anything my brand file doesn't answer, ask me one question at a time: pages and sections, content I have (logo, photos, texts), tone.
 If what I describe needs logins, payments, a database or a shop, tell me plainly that a website builder fits better.
@@ -52,22 +53,22 @@ Then plan, before any code: the sections and what goes in each, the files and fo
 
 ### 03 · Pick a reference and a direction
 
-Without a reference, Claude falls back on the default look. Find screenshots of a site you love on [Dribbble](https://dribbble.com), [httpster](https://httpster.net), [Awwwards](https://www.awwwards.com), [Land-book](https://land-book.com) or [Godly](https://godly.website), or a ready-made design prompt on [meez.design](https://meez.design), [websiteprompts.ai](https://websiteprompts.ai) or [motionsites.co](https://motionsites.co).
+Without a reference, Claude falls back on the default look. Find screenshots of a site you love on [Dribbble](https://dribbble.com), [httpster](https://httpster.net), [Awwwards](https://www.awwwards.com), [Land-book](https://land-book.com) or [Recent](https://recent.design) (formerly Godly).
 
 ```
-My design reference: [SCREENSHOTS OR A DESIGN PROMPT, e.g. "two screenshots of a site I love"]. No reference? Offer me three style directions, one line each.
+My design reference: [SCREENSHOTS, e.g. "two screenshots of a site I love"]. No reference? Offer me three style directions, one line each.
 Borrow the style only, never text, logos or images, and keep it plain HTML and CSS.
-Before any code, sum up the direction in one sentence (fonts, colours, layout, mood) and wait for my yes.
+Before any code, sum up the direction in one sentence (fonts, colors, layout, mood) and wait for my yes.
 ```
 
 ### 04 · Lay the foundations
 
-Built without a plan, every colour change means hunting through files. Fonts loaded from Google send every visitor's IP address to Google, which privacy laws like the EU's GDPR frown on. And about 6 in 10 website visits come from a phone, so [MDN](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Media_queries) and [web.dev](https://web.dev/responsive-web-design-basics/) recommend starting with the small screen.
+Built without a plan, every color change means hunting through files. Fonts loaded from Google send every visitor's IP address to Google, which privacy laws like the EU's GDPR frown on. And about 6 in 10 website visits come from a phone, so [MDN](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Media_queries) and [web.dev](https://web.dev/responsive-web-design-basics/) recommend starting with the small screen.
 
 ```
 Lay the foundations from brief.md and the design direction we agreed.
-1. Put colours, fonts, type sizes and spacing in one file as design tokens. Explain that changing a value there changes the whole site.
-2. Host my fonts [FONT NAMES] in this repo instead of loading them from Google. Check the licences allow it, keep only the weights I use, and trim the files.
+1. Put colors, fonts, type sizes and spacing in one file as design tokens. Explain that changing a value there changes the whole site.
+2. Host my fonts [FONT NAMES] in this repo instead of loading them from Google. Check the licenses allow it, keep only the weights I use, and trim the files.
 3. Build mobile-first: style for a phone screen first, then add styles for wider screens.
 4. Build the page structure, with [YOUR TEXT] wherever my text is missing.
 Then show me how to check that no request goes to Google.
@@ -149,5 +150,6 @@ This didn't work. I expected [WHAT YOU EXPECTED, e.g. "a table"]. I got [WHAT YO
 
 ## Next
 
+- Make it look like yours: the design guide [link, added once it's public]
 - Next set-up guide: [Install a Claude skill from GitHub safely, in 4 steps](install-a-skill-from-github.md)
 - Built yours, or got stuck? Send me your link or your feedback: hello@sinematasayi.com
