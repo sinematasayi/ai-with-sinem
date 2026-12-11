@@ -1,5 +1,5 @@
 ---
-title: "Build your website with Claude Code: 8 prompts from empty folder to live site"
+title: "Website, part 1 · Build your website with Claude Code: 8 prompts from empty folder to live site"
 level: Set up
 for: Non-technical people who want their own website, without a website builder
 date: 2026-12-09
@@ -7,7 +7,7 @@ verified: 2026-12-09
 updated: 2026-12-11
 ---
 
-# Build your website with Claude Code: 8 prompts from empty folder to live site
+# Website, part 1 · Build your website with Claude Code: 8 prompts from empty folder to live site
 
 **I give:** 8 prompts that take Claude Code from an empty folder to a live website.
 **You get:** a fast, mobile-friendly site on your own domain that you own, understand and can change yourself.
@@ -150,6 +150,6 @@ This didn't work. I expected [WHAT YOU EXPECTED, e.g. "a table"]. I got [WHAT YO
 
 ## Next
 
-- Make it look like yours: [7 prompts to make your website look like yours: from font to animation](make-your-website-look-like-yours.md)
+- Make it look like yours: [Website, part 2 · 7 prompts to make your website look like yours: from font to animation](make-your-website-look-like-yours.md)
 - Next set-up guide: [Install a Claude skill from GitHub safely, in 4 steps](install-a-skill-from-github.md)
 - Built yours, or got stuck? Send me your link or your feedback: hello@sinematasayi.com

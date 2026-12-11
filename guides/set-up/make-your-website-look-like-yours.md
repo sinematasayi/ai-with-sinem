@@ -1,12 +1,12 @@
 ---
-title: "7 prompts to make your website look like yours: from font to animation"
+title: "Website, part 2 · 7 prompts to make your website look like yours: from font to animation"
 level: Set up
 for: Non-technical people who built a site with Claude Code and want it to look like theirs
 date: 2026-12-11
 verified: 2026-12-11
 ---
 
-# 7 prompts to make your website look like yours: from font to animation
+# Website, part 2 · 7 prompts to make your website look like yours: from font to animation
 
 **I give:** 7 prompts, one per design stage, each with the tools that help at that stage.
 **You get:** a website that looks like yours, built up one stage at a time, with only the tools you need right now.
@@ -100,7 +100,7 @@ Run Lighthouse again and show me the score before and after. If performance drop
 
 ## How to use it
 
-1. **Set up:** a plain HTML and CSS site, for example from [Build your website with Claude Code](build-your-own-website-with-claude-code.md), and Claude Code on a Pro or Max plan. Git (free, on your own computer) helps, but you don't need a GitHub account. Add Anthropic's [Frontend Design plugin](https://claude.com/marketplace/plugins/frontend-design), which steers Claude away from default fonts and colors: type `/plugin install frontend-design@claude-plugins-official` and confirm.
+1. **Set up:** a plain HTML and CSS site, for example from [Website, part 1](build-your-own-website-with-claude-code.md), and Claude Code on a Pro or Max plan. Git (free, on your own computer) helps, but you don't need a GitHub account. Add Anthropic's [Frontend Design plugin](https://claude.com/marketplace/plugins/frontend-design), which steers Claude away from default fonts and colors: type `/plugin install frontend-design@claude-plugins-official` and confirm.
 2. **Run the prompts in order,** one per message, in default mode. 01–03 are the foundation. Use 04–07 when you hit the problem they solve, and stop when your site looks like yours.
 3. **Make it stick:**
    - Always on: 03 → DESIGN.md, which CLAUDE.md tells Claude to follow every session
@@ -116,5 +116,5 @@ This didn't work. I expected [WHAT YOU EXPECTED, e.g. "a calm footer"]. I got [W
 
 ## Next
 
-- Start here if you don't have a site yet: [Build your website with Claude Code: 8 prompts from empty folder to live site](build-your-own-website-with-claude-code.md)
+- Start here if you don't have a site yet: [Website, part 1 · Build your website with Claude Code: 8 prompts from empty folder to live site](build-your-own-website-with-claude-code.md)
 - Directed your own design? Send me your link: hello@sinematasayi.com
