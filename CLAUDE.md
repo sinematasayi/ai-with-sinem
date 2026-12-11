@@ -20,7 +20,7 @@ My public repo of AI guides and skills for people outside tech who want to upski
 
 ## How guides are written
 - Reader: someone outside tech, curious but overwhelmed. Why it matters to them first, then how.
-- Follow `templates/guide-template.md`: I give / You get → hook → why this works → 3–10 numbered units (prompts or steps) → how to use it → if it goes wrong → next. The two best-practice guides (use-claude-smarter, claude-code-best-practices) use an older format; refit them when they're next updated.
+- Guide format: I give / You get → hook → why this works → 3–10 numbered units (prompts or steps) → how to use it → if it goes wrong → next. The two best-practice guides (use-claude-smarter, claude-code-best-practices) use an older format; refit them when they're next updated.
 - Voice: plain English, first person, short sentences, no hype.
 - Levels: **Set up** goes in `guides/set-up/`, **Work smarter** in `guides/work-smarter/`.
 - Files: kebab-case, named after what the guide does, e.g. `use-claude-smarter.md`. No numbers.

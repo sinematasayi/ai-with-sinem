@@ -11,7 +11,6 @@ Everything is sorted by where you are with AI:
 - [Set up](guides/set-up/) is for your first steps: the basics, the tools, connecting Claude to your apps, and enough GitHub to follow along. New to all this? Start here.
 - [Work smarter](guides/work-smarter/) is for when you already use AI every day and want better answers with less effort.
 - [Skills](skills/) are instructions you add to Claude so it does one job your way, every time. Each one has a README that shows you how to install it.
-- [Templates](templates/) hold the format every guide follows, if you want to write your own.
 
 Working in go-to-market? The next levels, GTM and GEO, live in my [GTM Library](https://github.com/sinematasayi/gtm-library).
 
