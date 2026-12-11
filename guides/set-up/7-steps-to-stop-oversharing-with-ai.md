@@ -34,6 +34,8 @@ Rewrite this email to [PERSON, e.g. "my landlord"] about the [AMOUNT, e.g. "€X
 
 The AI does the same job with "my apartment" as with your real address.
 
+Removing the name isn't always enough. Data protection law counts a person as identifiable "directly or indirectly" ([GDPR, Article 4](https://eur-lex.europa.eu/eli/reg/2016/679/oj)), so a job title, a town and a date together can point to one person as clearly as a name. Share only what the task needs, and leave the rest out.
+
 Using AI for work too? The same goes for client names, client data and anything under an NDA, and step 07 is for you.
 
 ### 02 · Ask what it already knows about you
@@ -50,7 +52,7 @@ Now list what you've inferred about me that I never stated myself, such as my jo
 
 What it answers is only what it can see right now, and the inferences are guesses. For the full stored list, open the memory settings in step 03. When you're done, delete this chat too: it now holds a summary of you.
 
-### 03 · Clean up memories and old chats
+### 03 · Clean up memories, old chats and connected apps
 
 Without it, everything from step 02 stays. Deleting memory doesn't delete chats, and deleting chats doesn't delete memory, so do both.
 
@@ -61,6 +63,14 @@ Without it, everything from step 02 stays. Deleting memory doesn't delete chats,
 | Gemini | In settings, open your memory summary: view, edit, delete | Settings > Gemini History > Delete > All time |
 
 Deleted chats are removed from ChatGPT's and Claude's systems within 30 days ([OpenAI](https://help.openai.com/en/articles/8809935), [Anthropic](https://support.claude.com/en/articles/8230524-delete-or-rename-a-conversation)). Two limits: Gemini chats a reviewer already read are kept up to three years, even after you delete ([Google](https://support.google.com/gemini/answer/13594961)), and nothing removes what was already used to train a model ([Anthropic](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data)). So clean up, then move on to step 04.
+
+Pasted a password? Deleting the chat isn't enough. Change it, and any account that uses the same one, as the UK's cybersecurity agency advises for hacked accounts ([NCSC](https://www.ncsc.gov.uk/guidance/recovering-a-hacked-account)).
+
+Then check what it can reach. Connected apps let the AI read your email, calendar or files, and some can also create or change things there ([OpenAI](https://help.openai.com/en/articles/11487775-connectors-in-chatgpt), [Anthropic](https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp)). Remove the ones you don't use:
+
+- ChatGPT: Settings > Plugins, then select the app to disconnect it
+- Claude: Customize > Connectors, then ••• next to the connector > Remove
+- Gemini: Settings > Connected Apps, under Personal Intelligence if you don't see it ([help](https://support.google.com/gemini/answer/13695044))
 
 ### 04 · Switch off training
 
