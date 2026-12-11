@@ -150,6 +150,6 @@ This didn't work. I expected [WHAT YOU EXPECTED, e.g. "a table"]. I got [WHAT YO
 
 ## Next
 
-- Make it look like yours: the design guide [link, added once it's public]
+- Make it look like yours: [7 prompts to make your website look like yours: from font to animation](make-your-website-look-like-yours.md)
 - Next set-up guide: [Install a Claude skill from GitHub safely, in 4 steps](install-a-skill-from-github.md)
 - Built yours, or got stuck? Send me your link or your feedback: hello@sinematasayi.com
