@@ -5,6 +5,7 @@ for: People who talk to AI engines (e.g. ChatGPT, Claude or Gemini) every day an
 date: 2026-12-12
 verified: 2026-12-11
 status: live
+piece: prompting
 ---
 
 # 5 parts of a first prompt that works

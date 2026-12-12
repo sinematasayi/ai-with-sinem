@@ -5,6 +5,7 @@ for: Non-technical people who built a site with Claude Code and want it to look 
 date: 2026-12-11
 verified: 2026-12-11
 status: approved
+piece: ai-design-tools-by-stage
 ---
 
 # Website, part 2 · Customize your website with these 7 prompts: from font to animation

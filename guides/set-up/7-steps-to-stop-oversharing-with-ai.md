@@ -5,6 +5,7 @@ for: People who use ChatGPT, Claude or Gemini on a personal account, and never c
 date: 2026-12-11
 verified: 2026-12-11
 status: live
+piece: ai-privacy
 ---
 
 # 7 steps to stop oversharing with AI
