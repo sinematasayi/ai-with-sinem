@@ -6,12 +6,13 @@ Claude skills for everyday work outside GTM. One folder per skill, each with its
 
 **The goal:** an AI content team that gets me from a messy idea to a publish-ready piece (a caption, post, guide or case study) faster, in my own voice, with one brand file as the source of truth.
 
-Four skills do the work. They're my way of working, shared so you can copy it, not the one right way to write. Take what helps and change the rest.
+Five skills do the work. They're my way of working, shared so you can copy it, not the one right way to write. Take what helps and change the rest.
 
 **Which skill when**
 
 | When to use it | Skill | Who does what |
 |---|---|---|
+| A topic or question, and you want to know what's true before you write | [research-and-fact-check](research-and-fact-check/) | Claude researches and links every source, you check them |
 | A messy idea, and you want to see where it fits in your brand | [sort-raw-ideas](sort-raw-ideas/) | You decide, Claude sorts and drafts from your words |
 | Your own draft of anything: post, caption, newsletter, blog, or a guide or case study in your own format | [edit-draft-copy](edit-draft-copy/) | You write, Claude edits the text and style |
 | An approved piece you want on another platform | [edit-draft-copy](edit-draft-copy/), adapt mode | Claude reshapes, you approve |
