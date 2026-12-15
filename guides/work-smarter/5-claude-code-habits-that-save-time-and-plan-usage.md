@@ -1,5 +1,8 @@
 ---
+type: guide
 status: approved
+piece: claude-code-habits
+last_updated: 2026-12-09
 ---
 
 # 5 Claude Code habits that save time and plan usage

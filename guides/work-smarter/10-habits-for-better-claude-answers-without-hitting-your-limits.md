@@ -1,5 +1,8 @@
 ---
+type: guide
 status: approved
+piece: claude-habits
+last_updated: 2026-12-09
 ---
 
 # 10 habits for better Claude answers without hitting your limits

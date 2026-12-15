@@ -4,7 +4,8 @@ level: Set up
 for: Non-technical people who want their own website, without a website builder
 date: 2026-12-09
 verified: 2026-12-09
-updated: 2026-12-11
+last_updated: 2026-12-11
+type: guide
 status: approved
 piece: first-website
 ---

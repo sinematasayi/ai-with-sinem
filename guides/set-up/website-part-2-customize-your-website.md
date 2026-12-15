@@ -4,8 +4,10 @@ level: Set up
 for: Non-technical people who built a site with Claude Code and want it to look like theirs
 date: 2026-12-11
 verified: 2026-12-11
+type: guide
 status: approved
 piece: ai-design-tools-by-stage
+last_updated: 2026-12-11
 ---
 
 # Website, part 2 · Customize your website with these 7 prompts: from font to animation

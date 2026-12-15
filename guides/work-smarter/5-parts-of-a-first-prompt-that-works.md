@@ -4,8 +4,10 @@ level: Work smarter
 for: People who talk to AI engines (e.g. ChatGPT, Claude or Gemini) every day and want to get better results
 date: 2026-12-12
 verified: 2026-12-11
+type: guide
 status: live
 piece: prompting
+last_updated: 2026-12-12
 ---
 
 # 5 parts of a first prompt that works

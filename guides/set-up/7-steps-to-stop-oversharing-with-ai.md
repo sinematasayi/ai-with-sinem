@@ -4,8 +4,10 @@ level: Set up
 for: People who use ChatGPT, Claude or Gemini on a personal account, and never checked what happens to their chats
 date: 2026-12-11
 verified: 2026-12-11
+type: guide
 status: live
 piece: ai-privacy
+last_updated: 2026-12-11
 ---
 
 # 7 steps to stop oversharing with AI
