@@ -19,6 +19,10 @@ A guide walks you through one use case, with mini prompts to copy and a short ex
 
 A [skill](skills/) is a set of instructions you add to Claude so it does one real task your way, every time, like editing a draft or writing a case study. You install it once and run it whenever you need it. Each skill has a README that shows you how to install it.
 
+### Case studies: see how it went
+
+The story behind something I built or tested, including what went wrong. The first one: [I tried to stump Claude with five questions](case-studies/i-tried-to-stump-claude-with-five-questions.md).
+
 Working in go-to-market? The next levels, GTM and GEO, live in my [GTM Library](https://github.com/sinematasayi/gtm-library).
 
 ## How to use a guide

@@ -7,7 +7,7 @@ My public repo of AI guides and skills for people outside tech who want to upski
 - Each piece should leave them able to do one thing they couldn't before, without code.
 
 ## How it's organised
-- Only reader-facing pieces live here: guides and skills. Posts, case studies and other working files stay in the private claude-coach repo (`content/`).
+- Only reader-facing pieces live here: guides, skills, and case studies outside GTM (`case-studies/`, one file each, named after the title like a guide, and linked in README.md). Posts and other working files stay in the private claude-coach repo (`content/`).
 - Every guide or skill answers one use case: a moment when a reader would reach for it ("I want to set up Claude", "What is a CLAUDE.md?", "Why is Claude giving me wrong answers").
 - Two maturity levels: Set up (tools, connectors, GitHub basics) → Work smarter (prompts, shortcuts, saving usage, everyday use cases). More coming over time. 
 
