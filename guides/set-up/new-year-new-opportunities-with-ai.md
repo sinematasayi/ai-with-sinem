@@ -1,5 +1,5 @@
 ---
-title: "New year, new situationship: AI"
+title: "New year, new opportunities with AI."
 level: Set up
 for: Absolute beginners who want to start with AI and don't know where
 date: 2026-12-27
@@ -10,7 +10,7 @@ piece: get-confident-with-ai
 last_updated: 2026-12-29
 ---
 
-# New year, new situationship: AI
+# New year, new opportunities with AI.
 
 *5 tips to build a new skill, and the confidence that comes with it.*
 
@@ -23,9 +23,9 @@ This is how I'd start if I were an absolute beginner.
 
 Understanding how LLMs work (large language models, the technology behind ChatGPT, Claude and Gemini) and how to get the results you want is pretty much the same across AI tools.
 
-So learn and master one tool of your choice. You'll pick up the rest from there over time. Otherwise you'll easily get overwhelmed.
+So learn and **master one tool of your choice**. You'll pick up the rest from there over time. Otherwise you'll easily get overwhelmed.
 
-Start with the brain: pick one all-rounder like ChatGPT, Claude or Gemini.
+Start with the brain: pick one all-rounder like **ChatGPT, Claude or Gemini**.
 
 Master the basics before you move on to popular specialists (like [Higgsfield](https://higgsfield.ai/) for video, [Midjourney](https://www.midjourney.com/) for images or [Lovable](https://lovable.dev/) for websites). I say this because the internet gives us FOMO and makes us want things we don't need.
 
@@ -33,7 +33,7 @@ Master the basics before you move on to popular specialists (like [Higgsfield](h
 
 Frankly, AI is best learned by getting your hands dirty. Be curious and allow yourself to f* around.
 
-Start simple: think of things you do regularly, e.g. your meal plan, inbox, weekly work report or household budget. You know them well, so you'll see right away if the answer is any good.
+Start simple: think of **things you do regularly**, e.g. your meal plan, inbox, weekly work report or household budget. You know them well, so you'll see right away if the answer is any good.
 
 Not sure where to start? Ask it:
 
@@ -55,11 +55,11 @@ Once a prompt works, you can reuse it every week, and some tools can even run it
 >
 > **You (Agent: it works out the steps):** Email restaurants from my Gmail and get me a table each evening. If one is full, try another.
 
-For this, connect your browser and Gmail first, and use a tool that can run tasks on a schedule. Ask it to show you every email before it sends anything.
+For this, connect your browser and Gmail first, and use a tool that can run tasks on a schedule. Ask it to **show you every email before it sends anything**.
 
 ## 03 · Talk to AI like a colleague
 
-Good news: you don't need a prompt engineering certificate. But you do need to be clear about what you want and give it context. Brief it like someone on their first day, with four things:
+Good news: you don't need a prompt engineering certificate. But you do need to **be clear about what you want and give it context**. Brief it like someone on their first day, with four things:
 
 ```
 Plan 5 dinners for two (what you need). We want to stop ordering in (the goal). In the end I need a table and one shopping list (what done looks like). 30 minutes max, €100 a week, no fish (your limits).
@@ -69,11 +69,11 @@ Plan 5 dinners for two (what you need). We want to stop ordering in (the goal). 
 
 Tell it what's off and try again. Give it context, so it can follow your instructions better. Promise, it'll take feedback more seriously than your ex lol.
 
-And double-check anything important. It can make things up and still sound sure (this 'fake confidence' is called AI hallucination).
+And **double-check anything important**. It can make things up and still sound sure (this 'fake confidence' is called **AI hallucination**).
 
 ## 05 · Turn AI into your teacher
 
-The idea: use AI to help you learn AI :) For any new topic I'm eager to learn, AI is my teacher nowadays.
+The idea: **use AI to help you learn AI**. For any new topic I'm eager to learn, AI is my teacher nowadays.
 
 ```
 Be my teacher. I want to learn how AI works. Make me a 6-week study plan with weekly milestones, I have 3 hours a week. Explain everything in plain words. Quiz me every week, and only move on once I can explain it in my own words.
@@ -87,11 +87,11 @@ You can also ask it for learning cards, so it quizzes you:
 Make 10 learning cards from what we covered. Show me one question at a time and wait for my answer. Then tell me what I missed.
 ```
 
-It's worth it. In [one study](https://source.washu.edu/2006/03/repeated-testtaking-better-for-retention-than-repeated-studying-research-shows/), students who tested themselves still remembered 61% of a text a week later. Those who only read it again remembered 40%.
+It's worth it. In [one study](https://source.washu.edu/2006/03/repeated-testtaking-better-for-retention-than-repeated-studying-research-shows/), students who tested themselves still remembered **61% of a text a week later**. Those who only read it again remembered 40%.
 
 ### Get AI fluent
 
-Learn how LLMs work, and you'll understand what AI is capable of and where its limits are. That changes how you work with it.
+Learn how LLMs work, and you'll understand **what AI is capable of and where its limits are**. That changes how you work with it.
 
 The courses I'd start with:
 
@@ -110,5 +110,4 @@ The Anthropic courses (the ones with Claude in the link) are a no-brainer. You a
 
 ## Next
 
-- Before you share anything personal: [7 steps to stop oversharing with AI](7-steps-to-stop-oversharing-with-ai.md)
-- For better answers: [5 parts of a first prompt that works](../work-smarter/5-parts-of-a-first-prompt-that-works.md)
+- Want a guide on something? Write to me at hello@sinematasayi.com

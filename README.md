@@ -34,7 +34,7 @@ Working in go-to-market? The next levels, GTM and GEO, live in my [GTM Library](
 
 | Guide | What you'll learn | Level | Status |
 |---|---|---|---|
-| [New year, new situationship: AI](guides/set-up/put-ai-on-your-2027-vision-board.md) | Start with AI as a beginner: one tool, one real task and prompts to try today | Set up | live |
+| [New year, new opportunities with AI](guides/set-up/new-year-new-opportunities-with-ai.md) | Start with AI as a beginner: one tool, one real task and prompts to try today | Set up | live |
 | [Install a Claude skill from GitHub safely, in 4 steps](guides/set-up/install-a-claude-skill-from-github-safely-in-4-steps.md) | How to check a skill before it runs, then install it with a zip file or with Claude Code | Set up | live |
 | [Website, part 1 · Build your website with Claude Code: 8 prompts from empty folder to live site](guides/set-up/website-part-1-build-your-website-with-claude-code.md) | Build your own website with Claude Code, no website builder | Set up | live |
 | [Website, part 2 · Customize your website with these 7 prompts: from font to animation](guides/set-up/website-part-2-customize-your-website.md) | Give your site a look that's yours, with the right design tool at each stage | Set up | live |
