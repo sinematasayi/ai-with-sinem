@@ -1,5 +1,5 @@
 ---
-title: "Put AI on your 2027 vision board: 5 tips to build confidence with a new skill"
+title: "New year, new situationship: AI"
 level: Set up
 for: Absolute beginners who want to start with AI and don't know where
 date: 2026-12-27
@@ -10,7 +10,9 @@ piece: get-confident-with-ai
 last_updated: 2026-12-29
 ---
 
-# Put AI on your 2027 vision board: 5 tips to build confidence with a new skill
+# New year, new situationship: AI
+
+*5 tips to build a new skill, and the confidence that comes with it.*
 
 **I give:** 5 tips, the courses I recommend and prompts to try today
 **You get:** an easy start with AI, without the overwhelm
@@ -23,15 +25,15 @@ Understanding how LLMs work (large language models, the technology behind ChatGP
 
 So learn and master one tool of your choice. You'll pick up the rest from there over time. Otherwise you'll easily get overwhelmed.
 
-Start with the brain: an all-rounder like ChatGPT, Claude or Gemini. Master the basics first.
+Start with the brain: pick one all-rounder like ChatGPT, Claude or Gemini.
 
-Popular specialists can wait, unless you really need them. To name a few: [Higgsfield](https://higgsfield.ai/) for video, [Midjourney](https://www.midjourney.com/) for images, [Lovable](https://lovable.dev/) for websites, [21st.dev](https://21st.dev/) for design.
+Master the basics before you move on to popular specialists (like [Higgsfield](https://higgsfield.ai/) for video, [Midjourney](https://www.midjourney.com/) for images or [Lovable](https://lovable.dev/) for websites). I say this because the internet gives us FOMO and makes us want things we don't need.
 
 ## 02 · Start with one real task
 
 Frankly, AI is best learned by getting your hands dirty. Be curious and allow yourself to f* around.
 
-Think of things you do regularly: your meal plan, your weekly report, your inbox. You know them well, so you'll see right away if the answer is any good.
+Start simple: think of things you do regularly, e.g. your meal plan, inbox, weekly work report or household budget. You know them well, so you'll see right away if the answer is any good.
 
 Not sure where to start? Ask it:
 
@@ -40,20 +42,6 @@ Help me find tasks to hand over to you. Ask me about my week, one question at a 
 ```
 
 Once a prompt works, you can reuse it every week, and some tools can even run it for you on a schedule. That's your first easy automation.
-
-## 03 · Talk to AI like a colleague
-
-You don't need a prompt engineering course. Brief it like someone on their first day:
-
-```
-Plan 5 dinners for two (what you need). We want to stop ordering in (the goal). In the end I need a table and one shopping list (what done looks like). 30 minutes max, €100 a week, no fish (your limits).
-```
-
-## 04 · Don't stop at the first answer
-
-Tell it what's off and try again. It takes feedback better than your ex lol.
-
-And double-check anything important. It can be wrong and still sound sure. Yes, AI "hallucinates".
 
 ### Example: make it your travel agent
 
@@ -69,9 +57,23 @@ And double-check anything important. It can be wrong and still sound sure. Yes, 
 
 For this, connect your browser and Gmail first, and use a tool that can run tasks on a schedule. Ask it to show you every email before it sends anything.
 
-## 05 · Turn AI into your tutor
+## 03 · Talk to AI like a colleague
 
-Now learn how it works. What worked well for me is training my AI to become my teacher.
+Good news: you don't need a prompt engineering certificate. But you do need to be clear about what you want and give it context. Brief it like someone on their first day, with four things:
+
+```
+Plan 5 dinners for two (what you need). We want to stop ordering in (the goal). In the end I need a table and one shopping list (what done looks like). 30 minutes max, €100 a week, no fish (your limits).
+```
+
+## 04 · Don't stop at the first answer. Challenge it.
+
+Tell it what's off and try again. Give it context, so it can follow your instructions better. Promise, it'll take feedback more seriously than your ex lol.
+
+And double-check anything important. It can make things up and still sound sure (this 'fake confidence' is called AI hallucination).
+
+## 05 · Turn AI into your teacher
+
+The idea: use AI to help you learn AI :) For any new topic I'm eager to learn, AI is my teacher nowadays.
 
 ```
 Be my teacher. I want to learn how AI works. Make me a 6-week study plan with weekly milestones, I have 3 hours a week. Explain everything in plain words. Quiz me every week, and only move on once I can explain it in my own words.
