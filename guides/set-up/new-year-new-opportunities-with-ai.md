@@ -89,24 +89,29 @@ Make 10 learning cards from what we covered. Show me one question at a time and 
 
 It's worth it. In [one study](https://source.washu.edu/2006/03/repeated-testtaking-better-for-retention-than-repeated-studying-research-shows/), students who tested themselves still remembered **61% of a text a week later**. Those who only read it again remembered 40%.
 
-### Get AI fluent
+### From zero to AI fluent in 10 hours
 
 Learn how LLMs work, and you'll understand **what AI is capable of and where its limits are**. That changes how you work with it.
 
-The courses I'd start with:
+The courses I'd start with, and what you get out of each:
 
-- [Intro to Large Language Models](https://www.youtube.com/watch?v=zjkBMFhNj_g) by Andrej Karpathy, 1 hour on YouTube. Your most effective hour spent.
-- [Claude 101](https://academy.claude.com/courses/claude-101), 1.5 hours. The easiest way in if Claude is your tool.
-- [AI Capabilities and Limitations](https://academy.claude.com/courses/ai-capabilities-and-limitations), 3.5 hours.
-- [AI Fluency: Framework and Foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations), 4 hours.
+| Course | Time | Where | What you get out of it |
+|---|---|---|---|
+| [Intro to Large Language Models](https://www.youtube.com/watch?v=zjkBMFhNj_g) | 1 hour | Andrej Karpathy, on YouTube | Your most effective hour spent. You'll understand **what happens behind the chat window**, and why AI makes things up. |
+| [Claude 101](https://academy.claude.com/courses/claude-101) | 1.5 hours | Claude Academy | The easiest way in if Claude is your tool. You'll **finish one real task**, connect your apps and teach Claude how you like to work. |
+| [AI Capabilities and Limitations](https://academy.claude.com/courses/ai-capabilities-and-limitations) | 3.5 hours | Claude Academy | You'll know **which answers to double-check**, what went wrong when one is bad, and how to fix it. |
+| [AI Fluency: Framework and Foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations) | 4 hours | Claude Academy | You'll get **a method that works with any AI tool**: what to hand over, how to ask for it and how to judge the answer. |
 
-Once you're comfortable:
+### Once you're comfortable
 
-- [Introduction to Claude Cowork](https://academy.claude.com/courses/introduction-to-claude-cowork). For handing over whole tasks. Parts of it need a paid Claude plan.
-- [Claude Code in Action](https://academy.claude.com/courses/claude-code-in-action), 1 hour. For building things. You need to have used Claude Code before.
-- [Maven](https://maven.com/). High-quality courses you take with a group, if you want something more specific.
+| Course | Time | Where | What you get out of it |
+|---|---|---|---|
+| [Introduction to Claude Cowork](https://academy.claude.com/courses/introduction-to-claude-cowork) | 2.5 hours | Claude Academy | You'll **hand over a whole task** and get back a document, spreadsheet or deck to review. Parts of it need a paid Claude plan. |
+| [Claude Code in Action](https://academy.claude.com/courses/claude-code-in-action) | 1 hour | Claude Academy | You'll **let Claude work on its own for longer**, and know how to check the result. You need to have used Claude Code before. |
 
-The Anthropic courses (the ones with Claude in the link) are a no-brainer. You also get a badge you can post on LinkedIn.
+Want something more specific? [Maven](https://maven.com/) has high-quality courses you take with a group.
+
+The Anthropic courses (the ones from Claude Academy) are a no-brainer. You also get a badge you can post on LinkedIn.
 
 ## Next
 
