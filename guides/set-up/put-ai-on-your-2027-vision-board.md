@@ -7,7 +7,7 @@ verified: 2026-12-27
 type: guide
 status: approved
 piece: get-confident-with-ai
-last_updated: 2026-12-27
+last_updated: 2026-12-29
 ---
 
 # Put AI on your 2027 vision board: 5 tips to build confidence with a new skill
@@ -66,13 +66,25 @@ If there's one thing to take from this guide: allow yourself to f* around and ju
 
 Start with something easy that helps in your normal day to day, ideally something you do again and again. Once a prompt works, you can reuse it every week, and some tools can even run it for you on a schedule. That's your first easy automation.
 
-**What goes into a good prompt?** Everything you know you want, what you don't want, and your limits, like time or budget.
+**You don't need a prompt engineering course.** Just be specific about four things:
 
-Pick one and make it yours:
+```
+Plan 5 dinners for two (what you want). We get home late and tired (why). Give me a table and one shopping list (how it should look). 30 minutes max, no fish (your limits).
+```
 
-- **Meal planner:** "Plan 5 dinners for two. Budget doesn't matter, but I only have 30 minutes each evening. No fish. Write me the shopping list."
-- **Travel agent:** "Plan 4 days in Lisbon under €800, compare two options, book nothing."
-- **Subscription finder:** "Here are my monthly payments. List every recurring subscription." Leave out your name and account numbers. You decide what to keep.
+**Make it your travel agent.** Each prompt hands over a bit more. For this, connect your browser, Gmail and calendar first.
+
+> **You:** Plan 4 days in Lisbon under €800. Compare two options.
+>
+> **AI:** Here are your two options …
+>
+> **You:** Option 2. Find a free table for each evening.
+>
+> **AI:** Found them. Shall I book?
+>
+> **You:** Yes, email them from my Gmail. Then check for replies and put what's confirmed in my calendar.
+
+**Find your subscriptions:** "Here are my monthly payments. List every recurring subscription." Leave out your name and account numbers. You decide what to keep.
 
 You won't always get what you want right away. Tell it what's off and try again. Over time you'll learn how to work with it better. It's all part of the learning.
 
