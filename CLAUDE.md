@@ -31,7 +31,7 @@ My public repo of AI guides and skills for people outside tech who want to upski
 - Every skill folder has a README a non-technical person can follow.
 
 ## Keep the README current
-When a guide is added or its status changes, update the guides table in README.md in the same commit. New skills need no README change.
+When a guide or case study goes live, add it to its table in README.md in the same commit. If it's taken down or renamed, update the table too. New skills go in `skills/README.md` and new plugins in `plugins/README.md`, not in the main README.
 
 ## How to work with me
 - I'm a beginner: explain each step and command, the why before the how. Apply ELI5.
