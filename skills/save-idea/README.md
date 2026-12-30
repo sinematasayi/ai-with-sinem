@@ -20,7 +20,7 @@ You get the note in the chat, ready to copy. If you'd rather keep your ideas in 
 
 ## Install it
 
-This skill is part of the [content team](https://github.com/sinematasayi/ai-with-sinem/tree/main/plugins). In Claude Code you install the team once and have all eight skills.
+This skill is part of the [content team](https://github.com/sinematasayi/ai-with-sinem/tree/main/plugins). In Claude Code you install the team once and have all nine skills.
 
 **Only want this one, or using Claude on the website or in the app?** Download this folder, zip it, and upload the zip in Claude under Customize → Skills. [Step 03 of my install guide](https://github.com/sinematasayi/ai-with-sinem/blob/main/guides/set-up/install-a-claude-skill-from-github-safely-in-4-steps.md#03--download-and-install-it) shows every click. In Claude Code, copy the folder into `~/.claude/skills/`.
 
@@ -43,4 +43,4 @@ save idea: [YOUR VOICE NOTE OR THOUGHT, as messy as it came out]
 Change the fields in "Where it goes" in `SKILL.md` to match the columns you already use for ideas. Leave the "Don't" list alone: it keeps Claude from drafting before you've decided the idea is worth it.
 
 ---
-Made by [Sinem Atasayi](https://sinematasayi.com) · Part of the content team · Version 1.1.0, 2026-12-30
+Made by [Sinem Atasayi](https://sinematasayi.com) · Part of the content team · Version 1.2.0, 2026-12-30

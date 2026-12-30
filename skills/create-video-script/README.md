@@ -20,7 +20,7 @@ The best start is a one-minute voice memo of you talking about the topic, no scr
 
 ## Install it
 
-This skill is part of the [content team](https://github.com/sinematasayi/ai-with-sinem/tree/main/plugins). In Claude Code you install the team once and have all eight skills.
+This skill is part of the [content team](https://github.com/sinematasayi/ai-with-sinem/tree/main/plugins). In Claude Code you install the team once and have all nine skills.
 
 **Only want this one, or using Claude on the website or in the app?** Download this folder, zip it, and upload the zip in Claude under Customize → Skills. [Step 03 of my install guide](https://github.com/sinematasayi/ai-with-sinem/blob/main/guides/set-up/install-a-claude-skill-from-github-safely-in-4-steps.md#03--download-and-install-it) shows every click. In Claude Code, copy the folder into `~/.claude/skills/`.
 
@@ -43,4 +43,4 @@ Use the create-video-script skill. Make a Reel from [YOUR MATERIAL, e.g. "my voi
 Short video basics in `SKILL.md` sets the length (60 to 90 seconds) and the scene table. Change it if you post longer videos. Leave step 2 of `SKILL.md` alone: the five checks there keep weak hooks out.
 
 ---
-Made by [Sinem Atasayi](https://sinematasayi.com) · Part of the content team · Version 1.1.0, 2026-12-30
+Made by [Sinem Atasayi](https://sinematasayi.com) · Part of the content team · Version 1.2.0, 2026-12-30

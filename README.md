@@ -17,7 +17,7 @@ A guide walks you through one use case, with mini prompts to copy and a short ex
 
 ### Skills: install once, use again and again
 
-A [skill](skills/) is a set of instructions you add to Claude so it does one real task your way, every time, like editing a draft or writing a case study. You install it once and run it whenever you need it. Each skill has a README that shows you how to install it. Eight of them work together as a small [content team](plugins/).
+A [skill](skills/) is a set of instructions you add to Claude so it does one real task your way, every time, like editing a draft or writing a case study. You install it once and run it whenever you need it. Each skill has a README that shows you how to install it. Nine of them work together as a small [content team](plugins/README.md#content-team).
 
 ### Case studies: see how it went
 

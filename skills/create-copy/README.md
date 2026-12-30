@@ -18,7 +18,7 @@ If you have one, upload it when the skill asks. If you don't, you can make one i
 
 ## Install it
 
-This skill is part of the [content team](https://github.com/sinematasayi/ai-with-sinem/tree/main/plugins). In Claude Code you install the team once and have all eight skills.
+This skill is part of the [content team](https://github.com/sinematasayi/ai-with-sinem/tree/main/plugins). In Claude Code you install the team once and have all nine skills.
 
 **Only want this one, or using Claude on the website or in the app?** Download this folder, zip it, and upload the zip in Claude under Customize → Skills. [Step 03 of my install guide](https://github.com/sinematasayi/ai-with-sinem/blob/main/guides/set-up/install-a-claude-skill-from-github-safely-in-4-steps.md#03--download-and-install-it) shows every click. In Claude Code, copy the folder into `~/.claude/skills/`.
 
@@ -41,4 +41,4 @@ Use the create-copy skill. Write a [WHAT, e.g. "LinkedIn post"] from [YOUR MATER
 `references/types/post.md` and `article.md` hold the lengths and limits for LinkedIn, Instagram and Substack. Add a row for any other platform you use, or change the numbers to match what works for you. If your brand file says something different about a platform, the skill follows your brand file.
 
 ---
-Made by [Sinem Atasayi](https://sinematasayi.com) · Part of the content team · Version 1.1.0, 2026-12-30
+Made by [Sinem Atasayi](https://sinematasayi.com) · Part of the content team · Version 1.2.0, 2026-12-30

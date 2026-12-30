@@ -18,7 +18,7 @@ Have 2 to 5 things ready that you wrote yourself in the last 12 months, with no 
 
 ## Install it
 
-This skill is part of the [content team](https://github.com/sinematasayi/ai-with-sinem/tree/main/plugins). In Claude Code you install the team once and have all eight skills.
+This skill is part of the [content team](https://github.com/sinematasayi/ai-with-sinem/tree/main/plugins). In Claude Code you install the team once and have all nine skills.
 
 **Only want this one, or using Claude on the website or in the app?** Download this folder, zip it, and upload the zip in Claude under Customize → Skills. [Step 03 of my install guide](https://github.com/sinematasayi/ai-with-sinem/blob/main/guides/set-up/install-a-claude-skill-from-github-safely-in-4-steps.md#03--download-and-install-it) shows every click. In Claude Code, copy the folder into `~/.claude/skills/`.
 
@@ -45,4 +45,4 @@ Change the questions in `SKILL.md` if your brand needs something they don't cove
 Once you have your file, upload it whenever a skill asks for a brand file, or keep it in your project files so it's always there. Update it when your voice or your plans change.
 
 ---
-Made by [Sinem Atasayi](https://sinematasayi.com) · Part of the content team · Version 1.1.0, 2026-12-30
+Made by [Sinem Atasayi](https://sinematasayi.com) · Part of the content team · Version 1.2.0, 2026-12-30

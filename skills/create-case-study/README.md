@@ -20,7 +20,7 @@ Have your notes ready, in any form: a voice note, bullet points, a summary of th
 
 ## Install it
 
-This skill is part of the [content team](https://github.com/sinematasayi/ai-with-sinem/tree/main/plugins). In Claude Code you install the team once and have all eight skills.
+This skill is part of the [content team](https://github.com/sinematasayi/ai-with-sinem/tree/main/plugins). In Claude Code you install the team once and have all nine skills.
 
 **Only want this one, or using Claude on the website or in the app?** Download this folder, zip it, and upload the zip in Claude under Customize → Skills. [Step 03 of my install guide](https://github.com/sinematasayi/ai-with-sinem/blob/main/guides/set-up/install-a-claude-skill-from-github-safely-in-4-steps.md#03--download-and-install-it) shows every click. In Claude Code, copy the folder into `~/.claude/skills/`.
 
@@ -43,4 +43,4 @@ Use the create-case-study skill. Here's what I built: [YOUR NOTES, e.g. "a voice
 Change `references/case-study.md` if your case studies need a different structure or length. Leave the "Nothing made up" checks in `references/checks.md` alone: they keep invented numbers out of your proof.
 
 ---
-Made by [Sinem Atasayi](https://sinematasayi.com) · Part of the content team · Version 1.1.0, 2026-12-30
+Made by [Sinem Atasayi](https://sinematasayi.com) · Part of the content team · Version 1.2.0, 2026-12-30

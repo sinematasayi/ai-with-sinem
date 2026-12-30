@@ -10,8 +10,8 @@
   "plugins": [
     {
       "name": "content-team",
-      "description": "A small content team in Claude: a brand guide, an idea bank, writers for guides, case studies, videos and copy, an editor and a designer for carousels and guide pages.",
-      "version": "1.1.0",
+      "description": "A small content team in Claude: a brand guide, an idea bank, a researcher, writers for guides, case studies, videos and copy, an editor and a designer for carousels and guide pages.",
+      "version": "1.2.0",
       "author": {
         "name": "Sinem Atasayi"
       },
@@ -20,6 +20,7 @@
       "skills": [
         "./skills/build-your-brand-guide",
         "./skills/save-idea",
+        "./skills/research-and-fact-check",
         "./skills/create-guide",
         "./skills/create-case-study",
         "./skills/create-video-script",

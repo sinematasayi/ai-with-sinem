@@ -18,6 +18,8 @@ Web search has to be switched on in Claude, because the skill doesn't answer fro
 
 ## Install it
 
+This skill is part of the [content team](https://github.com/sinematasayi/ai-with-sinem/tree/main/plugins). In Claude Code you install the team once and have all nine skills. Only want this one? Here's how:
+
 **In Claude, on the website or in the app:** download this folder, zip it, then upload the zip under Customize → Skills. [Step 03 of my install guide](https://github.com/sinematasayi/ai-with-sinem/blob/main/guides/set-up/install-a-claude-skill-from-github-safely-in-4-steps.md#03--download-and-install-it) shows every click.
 
 **In Claude Code:** copy this folder into `~/.claude/skills/`.

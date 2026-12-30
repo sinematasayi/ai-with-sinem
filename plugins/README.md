@@ -1,36 +1,19 @@
 # Plugins
 
-A plugin is a set of skills you install in one go.
+A plugin is a set of skills that work together. You install it in one go.
 
 ## Content team
 
-Eight skills that work together like a small content team. You bring the idea and the facts only you know. Claude writes, edits and designs, and you approve.
+Just bring an idea. You and Claude work on it together until you have a full set of content for the platforms you use: a guide, a case study, a video script, an article, a post, a carousel. Claude can do the research too, and nothing is final until you say yes.
 
-It's for you if you want to post regularly, know what you want to say, and don't have a team to make it.
+![How the content team works, in three steps: build your story, make the masterpiece first, create your content. If you don't want to go in depth, skip step 2.](content-team.svg)
 
-### Who's on the team
+### Do you want to go in depth?
 
-| Role | Skill | Ask for it when |
-|---|---|---|
-| Brand strategist | [build-your-brand-guide](../skills/build-your-brand-guide/) | you want everything to sound like you |
-| Idea bank | [save-idea](../skills/save-idea/) | you have a thought and no time |
-| Guide writer | [create-guide](../skills/create-guide/) | you want to show people how to do something |
-| Case study writer | [create-case-study](../skills/create-case-study/) | you built or tested something |
-| Scriptwriter | [create-video-script](../skills/create-video-script/) | you want to say it on camera |
-| Copywriter | [create-copy](../skills/create-copy/) | you need a post, article, email or landing page |
-| Editor | [copy-editing](../skills/copy-editing/) | you wrote it yourself and want it better |
-| Designer | [create-visuals](../skills/create-visuals/) | you want a carousel, a cover or a guide as a web page |
+- **Yes:** you want to teach something, show how you built or tested it, or share a longer reflection. Make that first: it's your masterpiece. Then say "make the set", and Claude turns it into a video script, a post and a carousel, each with its own point.
+- **No:** one post, video or carousel says it all. Skip step 2.
 
-### Install it
-
-**In Claude, on the website or in the app:** pick the skills you want from the table, download each folder, zip it, and upload the zip under Customize → Skills. [Step 03 of my install guide](../guides/set-up/install-a-claude-skill-from-github-safely-in-4-steps.md#03--download-and-install-it) shows every click.
-
-**In Claude Code:**
-
-```
-/plugin marketplace add sinematasayi/ai-with-sinem
-/plugin install content-team@ai-with-sinem
-```
+**Want it to sound like you?** Say "make my brand file". [build-your-brand-guide](../skills/build-your-brand-guide/) asks you questions for about 15 minutes, and the skills that write and design use the result.
 
 ### Start here
 
@@ -40,11 +23,16 @@ An idea is enough. You don't need to set anything up first:
 Write a LinkedIn post about [YOUR IDEA, e.g. "why I stopped sending weekly reports"].
 ```
 
-Want it to sound more like you? Say "make my brand file". It takes about 15 minutes, and every skill on the team uses it.
+### Install it
 
-### Pick your path
+**In Claude, on the website or in the app:** pick the skills you want from [the list](../skills/README.md), download each folder, zip it, and upload the zip under Customize → Skills. [Step 03 of my install guide](../guides/set-up/install-a-claude-skill-from-github-safely-in-4-steps.md#03--download-and-install-it) shows every click.
 
-A small idea can become a post right away. A big one gets its full piece first. [See the paths in one picture](../skills/README.md#my-content-team).
+**In Claude Code:**
+
+```
+/plugin marketplace add sinematasayi/ai-with-sinem
+/plugin install content-team@ai-with-sinem
+```
 
 ### Good to know
 
@@ -53,4 +41,4 @@ A small idea can become a post right away. A big one gets its full piece first. 
 - The carousel maker needs Google Chrome. In a normal chat you paste the slide text into it yourself. In Claude Code, Claude makes the pictures for you.
 
 ---
-Made by [Sinem Atasayi](https://sinematasayi.com) · Version 1.1.0, 2026-12-30
+Made by [Sinem Atasayi](https://sinematasayi.com) · Version 1.2.0, 2026-12-30
