@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- This page is not allowed to contact the internet. Everything stays on this computer. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Guide maker</title>
+<style>
+:root{--blue:#0F52BB;--red:#5B1023;--ink:#111;--line:#d9d9d7;--grey:#5c5c5c;--head:"Bricolage Grotesque",sans-serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{height:100%;margin:0}
+body{font:16px/1.4 Geist,sans-serif;color:var(--ink);background:#f4f4f2;display:grid;grid-template-rows:auto minmax(0,1fr);height:100vh;min-width:900px;overflow:hidden}
+button,input{font:inherit;color:inherit}
+button{background:#fff;border:1px solid #aaa;border-radius:2px;padding:8px 14px;cursor:pointer;white-space:nowrap}
+button:hover{border-color:var(--ink)}button:disabled{opacity:.4;cursor:default}
+button.big{display:block;width:100%;background:var(--blue);border-color:var(--blue);color:#fff;font-weight:700;font-size:18px;line-height:1.2;padding:17px 18px;white-space:normal}
+button.big:hover{background:#0b4299}
+button.link{border:0;background:none;padding:2px 0;color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+button.link:hover{color:var(--ink)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+input[type=text]{width:100%;border:1px solid #aaa;border-radius:2px;padding:10px 12px;background:#fff}
+input[type=text]:focus{outline:3px solid var(--blue);outline-offset:-1px;border-color:var(--blue)}
+h1{font:800 clamp(28px,4.6vh,40px)/1.05 var(--head);letter-spacing:-.02em;margin:0}
+h2{font:800 27px/1.08 var(--head);letter-spacing:-.02em;margin:0}
+h3{font:800 19px/1.15 var(--head);letter-spacing:-.01em;margin:0}
+.sub{color:var(--grey);margin:6px 0 0;text-wrap:pretty}.small{font-size:14px;color:var(--grey)}
+header{background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:13px 24px;gap:20px;min-height:67px}
+header .logo{font:800 21px/1 var(--head);letter-spacing:-.02em;white-space:nowrap}
+header .right{flex:1 1 0;min-width:0;white-space:nowrap;display:flex;justify-content:flex-end;align-items:center;gap:8px}header .right a{margin-left:10px}header .left{display:flex;align-items:center;gap:18px;flex:1 1 0;min-width:0}#tabs{display:flex;gap:2px}#tabs button{border:0;background:none;padding:7px 10px;font-weight:600;color:var(--grey)}#tabs button:hover{color:var(--ink)}#tabs [aria-current]{color:var(--blue);box-shadow:inset 0 -3px var(--blue)}header a{color:var(--blue);text-underline-offset:3px}
+#steps{display:flex;align-items:center;gap:12px}
+#steps button{border:0;background:none;padding:4px;display:flex;align-items:center;gap:9px;color:var(--grey)}
+#steps button:hover:not(:disabled){color:var(--ink)}#steps button:disabled{opacity:1;color:#767676}
+#steps i{font:600 15px/30px Geist,sans-serif;width:30px;height:30px;border-radius:50%;background:#e4e4e2;text-align:center}
+#steps u{width:38px;height:2px;background:#d4d4d2}
+#steps .on{color:var(--ink);font-weight:700}#steps .on i{background:var(--blue);color:#fff}#steps .done i{background:var(--red);color:#fff}
+.mini{position:relative;overflow:hidden;outline:1px solid var(--line);background:#fff;pointer-events:none;flex:none}
+.mini>.cm{position:absolute;left:0;top:0;transform-origin:0 0}
+
+.set{display:flex;gap:6px;align-items:center}
+/* Home and Archive */
+#s1,#s5{overflow:auto;padding:clamp(18px,3.6vh,36px) 48px 32px}
+#s1 .head{display:flex;justify-content:space-between;align-items:end;gap:24px}
+#guides,#saved{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px;margin-top:22px;align-items:start}
+.guide{position:relative;background:#fff;border:1px solid #d4d4d2;border-radius:2px}.guide:hover{border-color:var(--ink)}
+.guide>button:first-child{display:flex;gap:16px;text-align:left;white-space:normal;padding:12px;border:0;background:none;align-items:flex-start;width:100%;min-height:140px}
+.guide>.link{margin:-30px 0 14px 120px;position:relative;font-size:14px;display:block}
+.guide b{display:block;font:800 19px/1.12 var(--head);letter-spacing:-.01em;margin:3px 0 7px;text-wrap:balance}
+.guide em{font-style:normal;font-weight:600;font-size:13px;color:var(--blue);display:block}.guide .small{display:block}
+#saved .guide b{padding-right:18px}.bin{position:absolute;right:5px;top:5px;border:0;padding:1px 7px;color:var(--grey);font-size:15px;background:none}.bin:hover{color:var(--red)}.bin.sure{background:var(--red);color:#fff}
+body.over #s1{outline:4px dashed var(--blue);outline-offset:-10px}
+#none{margin-top:22px;max-width:640px}
+
+/* Layout and Text */
+#s2{display:grid;grid-template-columns:250px minmax(0,1fr) 384px;min-height:0}
+#outline{background:#fff;border-right:1px solid var(--line);overflow:auto;padding:18px 14px}
+#outline .it{display:grid;grid-template-columns:20px 1fr auto;gap:8px;align-items:baseline;width:100%;border:0;background:none;text-align:left;white-space:normal;padding:8px 6px;font-size:15px;line-height:1.25}#outline .it:hover{background:#f4f4f2}
+#outline i{font:800 16px/1 var(--head);color:var(--blue)}#outline em{font-style:normal;font-weight:700;color:var(--red);font-size:12px;white-space:nowrap}
+#outline .why{border:0;background:none;color:var(--red);text-align:left;white-space:normal;font-size:13px;line-height:1.3;padding:0 6px 8px 34px}#outline .why:hover{text-decoration:underline}
+#stage{position:relative;min-width:0;min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+#top{display:flex;gap:26px;justify-content:center;padding:12px}#views{display:flex;gap:8px}
+[aria-pressed=true]{outline:3px solid var(--blue);outline-offset:-1px}
+#views [aria-pressed=true]{font-weight:600}
+#hold{position:relative;overflow:hidden}
+iframe{position:absolute;top:0;border:0;background:#fff;box-shadow:0 0 0 1px #cfcfcd;transform-origin:0 0}
+#check{padding:10px 16px 12px;text-align:center;font-size:15px}
+#check span{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:2px;padding:6px 12px;margin:2px}
+#check .warn{border-color:var(--red);color:var(--red);font-weight:500}
+#panel{background:#fff;border-left:1px solid var(--line);display:flex;flex-direction:column;min-height:0}
+#set{flex:1;overflow:auto;padding:22px 26px 16px}
+.go{padding:14px 26px 20px;border-top:1px solid var(--line)}
+#looks,#design{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:14px}
+#looks button,#design button{padding:9px 9px 8px;border-color:#d4d4d2;text-align:left;font-size:14px;line-height:1.2;white-space:normal}#looks .set,#design .set{gap:4px;margin-bottom:7px}
+#design .small{display:block;margin-top:3px;font-weight:400}#looks [aria-pressed=true],#design [aria-pressed=true]{font-weight:600}
+#sizes{display:grid;grid-template-columns:1fr auto auto;gap:9px 10px;align-items:center;margin-top:10px}#sizes small{color:var(--grey)}#sizes .off{color:var(--red);font-weight:600}
+input[type=number]{border:1px solid #aaa;border-radius:2px;background:#fff}#sizes input{width:72px;padding:6px 8px}
+#twin ul{margin:10px 0 0;padding-left:18px;font-size:14px;line-height:1.35}#twin li{margin-top:7px}#twin li button{font-size:14px;line-height:1.35;white-space:normal;text-align:left}summary{cursor:pointer;color:var(--blue);font-weight:600;font-size:14px;margin-top:9px}
+.block{border-top:1px solid var(--line);margin-top:20px;padding-top:16px}
+.sw{display:flex;gap:9px;margin-top:10px}.sw button{width:38px;height:38px;padding:0;border:1px solid #bbb}.sw button[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:2px}
+label.f{display:block;font-weight:600;margin-top:17px}label.f small{display:block;font-weight:400;font-size:14px;color:var(--grey)}label.f input{margin-top:6px;font-weight:400}
+
+/* changing by hand */
+#tools{display:flex;gap:8px}#tools button{font-weight:600}#tools [aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+#side{position:absolute;width:12px;height:26px;background:#fff;border:3px solid var(--blue);border-radius:2px;display:none;touch-action:none;cursor:ew-resize}
+#mover{position:absolute;background:var(--blue);color:#fff;font-size:13px;font-weight:600;line-height:1;padding:7px 11px;border-radius:2px;display:none;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+#sel{position:absolute;border:3px solid var(--blue);box-shadow:0 0 0 2px #fff;pointer-events:none;display:none}
+#grip{position:absolute;width:20px;height:20px;background:#fff;border:4px solid var(--blue);border-radius:2px;display:none;touch-action:none;cursor:nwse-resize}
+#bar{position:absolute;display:none;background:#fff;border:1px solid var(--ink);border-radius:2px;padding:7px 9px;max-width:calc(100% - 16px);z-index:5;box-shadow:0 5px 18px rgba(17,17,17,.22)}
+#bar .one,#bar .two{display:flex;flex-wrap:wrap;gap:6px;align-items:center}#bar .two{margin-top:6px;gap:4px 14px}
+#bar button{padding:5px 9px;border-color:transparent;font-size:15px;font-weight:600;line-height:1.2}#bar button:hover{border-color:#aaa}#bar [aria-pressed=true]{background:var(--blue);color:#fff}
+#bar .px{width:58px;padding:4px 6px;font-size:15px;font-weight:600}#bar .pxl{display:flex;align-items:center;gap:4px;font-size:13px;color:#555}#bar .say{width:190px;padding:5px 8px;font-size:15px}
+#bar u{width:1px;height:22px;background:var(--line);margin:0 2px}#bar .pic{padding:5px 6px}#bar .pic svg{display:block}
+#bar .two button{color:var(--blue);padding:3px 2px;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+#bar .dot{width:25px;height:25px;border-radius:50%;padding:0;border:1px solid #999;flex:none}#bar .dot[aria-pressed=true],#bar .dot.on{outline:3px solid var(--blue);outline-offset:2px}
+#bar .any{position:relative;display:grid;place-items:center;font-weight:600;cursor:pointer;overflow:hidden;font-size:17px;line-height:1}#bar .any input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;padding:0;border:0}#bar .any:focus-within{outline:3px solid var(--blue);outline-offset:2px}
+header .right button{padding:7px 13px}
+
+/* Preview */
+#s4{display:grid;grid-template-columns:minmax(0,1fr) 400px;min-height:0;position:relative}
+#get{overflow:auto;padding:clamp(18px,3.4vh,32px) 48px 24px}
+#places{display:grid;gap:10px;margin-top:18px;max-width:900px}
+#places .place{background:#fff;border:1px solid #d4d4d2;border-radius:2px;padding:14px 18px;display:grid;grid-template-columns:300px minmax(0,1fr);gap:24px;align-items:center}
+#places .what{display:grid;grid-template-columns:24px 1fr;gap:14px;align-items:center;align-self:stretch}#places label{cursor:pointer}#places .what .sub{font-size:15px}#places #pdf{margin-top:10px}
+.shape{font:500 13px/1.3 "Geist Mono",monospace;margin-top:5px}#places .set{gap:10px;min-width:0}#places .set button{padding:0;border:0;background:none;max-width:100%;overflow:hidden}#places .set button:hover .mini{outline:2px solid var(--ink)}
+#places .place:has(input:checked){outline:3px solid var(--blue);outline-offset:-1px}
+input[type=checkbox]{width:19px;height:19px;accent-color:var(--blue);margin:0}
+.strip{display:flex;gap:6px;width:max-content}.strip iframe{pointer-events:none}#bigpic .strip{gap:16px}#bigpic .mini{pointer-events:auto}
+#places .strip{max-width:100%;overflow:hidden}.strip{background:#dfdfdc}
+#see{position:absolute;left:-9999px;top:0;width:390px;height:800px;overflow:hidden}
+#ready{background:#fff;border-left:1px solid var(--line);display:flex;flex-direction:column;min-height:0}#sum{flex:1;overflow:auto;padding:22px 26px}
+.kick{font:500 13px/1.3 "Geist Mono",monospace;letter-spacing:.05em;text-transform:uppercase;color:var(--blue);margin-bottom:7px}
+#todo{margin-top:16px}#todo div{margin-top:7px}#todo button{color:var(--red);font-size:15px;white-space:normal;text-align:left}
+dialog{border:0;border-radius:2px;padding:26px 28px;width:min(900px,92vw);max-height:92vh;overflow:auto;box-shadow:0 0 0 1px var(--ink);color:var(--ink)}dialog::backdrop{background:rgba(17,17,17,.5)}
+dialog>.top{display:flex;justify-content:space-between;gap:20px;align-items:start}
+#big{width:auto;max-width:92vw}#bigpic{margin:16px auto 0;max-width:100%;overflow:auto;width:fit-content;padding:1px}
+#stickers h3{margin:18px 0 9px}#stlist,#iclist{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}#iclist{grid-template-columns:repeat(10,1fr)}#stlist button,#iclist button{border-color:#d4d4d2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:10px 4px;font-size:13px;font-weight:500;overflow:hidden}
+#stlist .hold{height:112px;zoom:.86;display:grid;place-items:center}#stlist .stick{position:relative;display:flex;align-items:center;justify-content:center}#stlist .stick svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}#stlist .stick b{position:relative;font-family:var(--head);font-weight:800;line-height:1;text-align:center;white-space:nowrap}#iclist svg{width:34px;height:34px}#logobtn{margin-top:8px}
+#toast{position:fixed;left:14px;bottom:14px;pointer-events:none;background:var(--ink);color:#fff;padding:12px 18px;border-radius:2px;max-width:300px;display:none;z-index:9}
+@media (max-width:1240px){#s2{grid-template-columns:200px minmax(0,1fr) 344px}#s4{grid-template-columns:minmax(0,1fr) 340px}#places .place{grid-template-columns:230px minmax(0,1fr);gap:16px}#s1,#s5,#get{padding-left:28px;padding-right:28px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="left"><div class="logo">Guide maker</div><nav id="tabs" aria-label="Pages"><button id="home" type="button">Home</button><button id="draft" type="button">Draft</button><button id="archive" type="button">Archive</button></nav></div>
+  <nav id="steps" aria-label="Steps"></nav>
+  <div class="right"><button id="undo" title="Cmd + Z" hidden>Undo</button><button id="redo" title="Cmd + Shift + Z" hidden>Redo</button><button id="save" title="Keeps this version under Archive (Cmd + S)" hidden>Save</button><a href="carousel-maker.html">Carousel maker</a></div>
+</header>
+
+<main id="s1" hidden>
+  <div class="head"><div><h1>Which guide do you want to work on?</h1><p class="sub" id="from"></p></div><button id="open">Open a guide file</button></div>
+  <div id="guides"></div>
+  <p id="none" hidden></p>
+</main>
+
+<main id="s5" hidden>
+  <h1>Archive</h1>
+  <p class="sub">What you changed and saved, newest first. Click one to open it as your draft.</p>
+  <div id="saved"></div>
+</main>
+
+<main id="s2" hidden>
+  <nav id="outline" aria-label="Parts of your guide"></nav>
+  <div id="stage"><div id="top"><div id="views"></div><div id="tools"><button type="button" id="addbox">+ Text box</button><button type="button" id="stickbtn">+ Sticker or icon</button><button type="button" id="gridbtn" aria-pressed="false" title="Columns and the normal place of every part">Grid</button><button type="button" id="snapbtn" aria-pressed="true" title="On: texts drop between other texts. Off, or with Option held: anywhere.">Snap</button></div></div><div id="hold"><div id="sel"></div><div id="grip" title="Drag to change the size"></div><div id="side" title="Drag to make the text wider or narrower"></div><div id="mover" title="Drag to move this text">Move</div><div id="bar" role="toolbar" aria-label="Change this part"></div></div><div id="check" role="status"></div></div>
+  <aside id="panel"><div id="set"></div><div class="go"><button class="big" id="next">Next: download →</button></div></aside>
+</main>
+
+<main id="s4" hidden>
+  <div id="get"><h1>Preview</h1><p class="sub">Every format in its own shape. Click one to see it bigger. Tick what you need.</p><div id="places"></div></div>
+  <aside id="ready"><div id="sum"></div><div class="go"><button class="big" id="download"></button></div></aside>
+  <div id="see" aria-hidden="true"></div>
+</main>
+
+<dialog id="stickers"><div class="top"><div><h2>Add a sticker, icon or logo</h2><p class="sub">Click one. Then drag it on the page, change its size, color or words.</p></div><button data-close>Close</button></div><h3>Stickers</h3><div id="stlist"></div><h3>Icons</h3><div id="iclist"></div><h3>Logo or picture</h3><p class="sub">From your computer. PNG or SVG with an empty background looks best.</p><button type="button" id="logobtn">Pick a logo or picture</button></dialog>
+<dialog id="big"><div class="top"><div><h2 id="bighead"></h2><p class="sub" id="bigsub"></p></div><button data-close>Close</button></div><div id="bigpic"></div></dialog>
+<div id="toast" role="status"></div>
+<input type="file" id="file" accept=".md,.markdown,.txt,text/markdown,text/plain" hidden>
+<input type="file" id="logo" accept="image/*,.svg" hidden>
+<script src="brand/brand.js"></script>
+<script src="brand/fonts.js"></script>
+<script src="parts/stickers.js"></script>
+<script src="parts/slides.js"></script>
+<script src="parts/files.js"></script>
+<script src="parts/guide-parts.js"></script>
+<script src="parts/guide-light.js"></script>
+<script src="parts/guide.js"></script>
+<script src="parts/guide-compare.js"></script>
+<script src="parts/guide-edit.js"></script>
+<script src="parts/guide-maker.js"></script>
+</body>
+</html>

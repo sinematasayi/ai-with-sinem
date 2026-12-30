@@ -1,0 +1,8 @@
+{
+  "name": "Claude habits one-pager",
+  "size": "feed",
+  "caption": "",
+  "slides": [
+    {"layout": "onepager", "color": "dark1", "sign": "10", "head": "habits\nfor better\nClaude\nanswers", "list": ["One task, one chat", "Write down what Claude should always know", "Switch off connectors you don’t need", "Be specific", "Edit your message instead of correcting it", "Keep a steady rhythm", "Agree on a plan before big tasks", "Match the model to the job", "Turn repeat tasks into a reusable recipe", "Check where your usage goes"]}
+  ]
+}

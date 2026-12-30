@@ -2,27 +2,27 @@
 
 Claude skills for everyday work outside GTM. One folder per skill, each with its own README on how to install and use it.
 
-## My content system
+## My content team
 
-**The goal:** an AI content team that gets me from a messy idea to a publish-ready piece (a caption, post, guide or case study) faster, in my own voice, with one brand file as the source of truth.
+Nine skills that take you from a messy idea to a finished piece, in your own voice. You bring the idea and the facts, Claude does the rest, and you approve.
 
-Five skills do the work. They're my way of working, shared so you can copy it, not the one right way to write. Take what helps and change the rest.
+![Three steps: catch the idea, make the full piece first, make what you post. A small idea goes from step 1 straight to step 3. A big idea goes through step 2.](content-team-paths.svg)
 
-**Which skill when**
+You can start at any step. Find what you have, and go from there:
 
-| When to use it | Skill | Who does what |
+| You have | Start with | Then |
 |---|---|---|
-| A topic or question, and you want to know what's true before you write | [research-and-fact-check](research-and-fact-check/) | Claude researches and links every source, you check them |
-| A messy idea, and you want to see where it fits in your brand | [sort-raw-ideas](sort-raw-ideas/) | You decide, Claude sorts and drafts from your words |
-| Your own draft of anything: post, caption, newsletter, blog, or a guide or case study in your own format | [edit-draft-copy](edit-draft-copy/) | You write, Claude edits the text and style |
-| An approved piece you want on another platform | [edit-draft-copy](edit-draft-copy/), adapt mode | Claude reshapes, you approve |
-| A how-to guide you want in my guide format | [write-how-to-guide](write-how-to-guide/) | Claude writes, you supply the facts |
-| A build or project you want written up in my case study format | [write-case-study](write-case-study/) | Claude writes, you supply the facts |
+| A thought and no time | [save-idea](save-idea/) | Pick it up later: "continue the idea" |
+| A topic, but you're not sure what's true | [research-and-fact-check](research-and-fact-check/) | Any path below |
+| One small idea to post | [create-copy](create-copy/) for a post, [create-video-script](create-video-script/) for a video, [create-visuals](create-visuals/) for a carousel | Post it |
+| Something you can teach | [create-guide](create-guide/) | "Make the set" |
+| Something you built or tested | [create-case-study](create-case-study/) | "Make the set" |
+| Something you wrote yourself | [copy-editing](copy-editing/) | Post it, or "make the set" |
 
-**Why guides and case studies get their own skills:** edit-draft-copy works on text and style, whatever the format. For guides and case studies, the structure is the point: what goes first, what must be proven, what the reader can do after. Those two skills carry my structure, so Claude writes the whole piece to it.
+**"Make the set"** turns one finished piece into several: a video, a post and a carousel, each with its own point.
 
-**No fixed order.** Each skill works on its own. Start with whichever matches what you have. Two common paths:
-- Messy idea → sort-raw-ideas → edit-draft-copy → post.
-- Finished build → write-case-study → edit-draft-copy in adapt mode → LinkedIn post.
+**Want it to sound like you?** Do [build-your-brand-guide](build-your-brand-guide/) once, in about 15 minutes. The skills that write and design use the file it makes.
 
-**What's next.** This is version one. Next on the list: editing beyond copy (visuals and video), distribution (scheduling posts from a content strategy), and bundling the skills into one plugin. The full story is in the [AI content team case study](https://github.com/sinematasayi/gtm-library/tree/main/use-cases/06-ai-content-team). Ideas welcome: hello@sinematasayi.com.
+**Install:** each skill's README shows you how. In Claude Code, the [content team plugin](../plugins/) gives you eight of them in one go, and you add research-and-fact-check yourself.
+
+Ideas welcome: hello@sinematasayi.com.

@@ -27,7 +27,7 @@ My public repo of AI guides and skills for people outside tech who want to upski
 
 ## How skills are added
 - Every public skill is a one-off copy of a private claude-coach skill, made with release-skill. It doesn't stay in sync; a major change means a new release and version number.
-- Names: kebab-case, verb first, in words a beginner gets (e.g. `write-how-to-guide`).
+- Names: kebab-case, verb first, in words a beginner gets (e.g. `create-guide`).
 - Every skill folder has a README a non-technical person can follow.
 
 ## Keep the README current

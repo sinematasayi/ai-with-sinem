@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="686" viewBox="0 0 680 686" role="img" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"><title>The paths through the content team</title><desc>A small idea goes from step 1 straight to step 3. A big idea gets its full piece first, a guide, a case study or your own text, and becomes posts after that. Step 1, catch the idea: save-idea, research-and-fact-check. Step 2, make the full piece: create-guide, create-case-study, copy-editing. Step 3, make what you post: create-copy, create-video-script, create-visuals.</desc><rect width="680" height="686" rx="18" fill="#F6F5F1"/>
+<rect x="20" y="20" width="640" height="154" rx="16" fill="#FFFFFF" stroke="#C9C7BF"/>
+<circle cx="50" cy="48" r="14" fill="#0F52BB"/>
+<text x="50" y="54" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="74" y="55" font-size="19" font-weight="700" fill="#1D1D1B" text-anchor="start">Catch the idea</text>
+<rect x="34" y="72" width="612" height="40" rx="9" fill="#EAF1FC" stroke="#EAF1FC"/>
+<text x="48" y="98" font-size="16" font-weight="700" fill="#0B3C8A" text-anchor="start">save-idea</text>
+<text x="270" y="98" font-size="15.5" font-weight="400" fill="#1D1D1B" text-anchor="start">Keeps your thought for later</text>
+<rect x="34" y="120" width="612" height="40" rx="9" fill="#EAF1FC" stroke="#EAF1FC"/>
+<text x="48" y="146" font-size="16" font-weight="700" fill="#0B3C8A" text-anchor="start">research-and-fact-check</text>
+<text x="270" y="146" font-size="15.5" font-weight="400" fill="#1D1D1B" text-anchor="start">Finds out what&#x27;s true</text>
+<path d="M98 174V459M91 451l7 8 7-8" fill="none" stroke="#1D1D1B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400 174V213M393 205l7 8 7-8" fill="none" stroke="#1D1D1B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="120" y="201" font-size="16" font-weight="700" fill="#1D1D1B" text-anchor="start">Small idea</text>
+<text x="418" y="201" font-size="16" font-weight="700" fill="#1D1D1B" text-anchor="start">Big idea</text>
+<rect x="170" y="218" width="490" height="202" rx="16" fill="#FFFFFF" stroke="#C9C7BF"/>
+<circle cx="200" cy="246" r="14" fill="#0F52BB"/>
+<text x="200" y="252" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="224" y="253" font-size="19" font-weight="700" fill="#1D1D1B" text-anchor="start">Make the full piece first</text>
+<rect x="184" y="270" width="462" height="40" rx="9" fill="#EAF1FC" stroke="#EAF1FC"/>
+<text x="198" y="296" font-size="16" font-weight="700" fill="#0B3C8A" text-anchor="start">create-guide</text>
+<text x="380" y="296" font-size="15.5" font-weight="400" fill="#1D1D1B" text-anchor="start">Others can follow it</text>
+<rect x="184" y="318" width="462" height="40" rx="9" fill="#EAF1FC" stroke="#EAF1FC"/>
+<text x="198" y="344" font-size="16" font-weight="700" fill="#0B3C8A" text-anchor="start">create-case-study</text>
+<text x="380" y="344" font-size="15.5" font-weight="400" fill="#1D1D1B" text-anchor="start">You built or tested it</text>
+<rect x="184" y="366" width="462" height="40" rx="9" fill="#EAF1FC" stroke="#EAF1FC"/>
+<text x="198" y="392" font-size="16" font-weight="700" fill="#0B3C8A" text-anchor="start">copy-editing</text>
+<text x="380" y="392" font-size="15.5" font-weight="400" fill="#1D1D1B" text-anchor="start">You wrote it yourself</text>
+<path d="M400 420V459M393 451l7 8 7-8" fill="none" stroke="#1D1D1B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="418" y="447" font-size="16" font-weight="700" fill="#1D1D1B" text-anchor="start">“Make the set”</text>
+<rect x="20" y="464" width="640" height="202" rx="16" fill="#FFFFFF" stroke="#C9C7BF"/>
+<circle cx="50" cy="492" r="14" fill="#0F52BB"/>
+<text x="50" y="498" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="74" y="499" font-size="19" font-weight="700" fill="#1D1D1B" text-anchor="start">Make what you post</text>
+<rect x="34" y="516" width="612" height="40" rx="9" fill="#EAF1FC" stroke="#EAF1FC"/>
+<text x="48" y="542" font-size="16" font-weight="700" fill="#0B3C8A" text-anchor="start">create-copy</text>
+<text x="270" y="542" font-size="15.5" font-weight="400" fill="#1D1D1B" text-anchor="start">Post, article, caption, email</text>
+<rect x="34" y="564" width="612" height="40" rx="9" fill="#EAF1FC" stroke="#EAF1FC"/>
+<text x="48" y="590" font-size="16" font-weight="700" fill="#0B3C8A" text-anchor="start">create-video-script</text>
+<text x="270" y="590" font-size="15.5" font-weight="400" fill="#1D1D1B" text-anchor="start">Short video you speak in</text>
+<rect x="34" y="612" width="612" height="40" rx="9" fill="#EAF1FC" stroke="#EAF1FC"/>
+<text x="48" y="638" font-size="16" font-weight="700" fill="#0B3C8A" text-anchor="start">create-visuals</text>
+<text x="270" y="638" font-size="15.5" font-weight="400" fill="#1D1D1B" text-anchor="start">Carousel, one-pager, cover</text>
+</svg>

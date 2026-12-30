@@ -1,0 +1,13 @@
+{
+  "name": "Claude habits carousel",
+  "size": "feed",
+  "caption": "",
+  "slides": [
+    {"layout": "sign", "color": "dark1", "label": "Guide", "sign": "3", "head": "habits for better Claude answers"},
+    {"layout": "point", "color": "white", "label": "Why it works", "head": "Claude re-reads the whole chat *every time* it replies.", "text": "So a long chat hits your limits sooner, and Claude gets less sharp."},
+    {"layout": "tip", "color": "white", "label": "Habit", "sign": "1", "head": "One task, one chat.", "text": "A chat that covers five topics drags all five along. A fresh chat starts light and focused.", "prompt": "Summarize what we decided and what’s still open in 3-5 bullet points, so I can start a fresh chat with it."},
+    {"layout": "tip", "color": "white", "label": "Habit", "sign": "2", "head": "Write down what Claude should always know.", "text": "Otherwise you type your preferences again in every chat, and the results vary. Save them once, in your profile preferences or a project’s instructions.", "prompt": "Based on this chat, write 5 short rules about how I like to work that I can save as my standing instructions."},
+    {"layout": "tip", "color": "white", "label": "Habit", "sign": "3", "head": "Switch off connectors you don’t need.", "text": "Connected apps like Gmail or Notion can add instructions that Claude carries around, even when you don’t use them.", "prompt": "Which of my connectors do you actually need for this task? List the ones I can switch off."},
+    {"layout": "list", "color": "dark1", "label": "Save this", "head": "Before your next chat", "list": ["New task, new chat", "My preferences are saved", "Only the connectors this task needs are on"], "after": "All 10 habits are in the full guide.", "arrow": false}
+  ]
+}
